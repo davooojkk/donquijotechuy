@@ -19,7 +19,7 @@ export const cartaData = {
           { nombre: "Muzzarella a la Provenzal", medioMetro: 770, porcion: 440 },
           {
             nombre: "Del Monte",
-            descripcion: "Palmito y aceitunas.",
+            descripcion: "Palmitos y aceitunas.",
             medioMetro: 770,
             porcion: 440,
           },
@@ -393,7 +393,7 @@ export const cartaData = {
           { nombre: "Lenguado al Roquefort", precio: 790 },
           {
             nombre: "Miniatura de Cazón",
-            descripcion: "Milanesa de cazón chica.",
+            descripcion: "Milanesa chica de cazón.",
             precio: 550,
           },
         ],
@@ -493,7 +493,7 @@ export const cartaData = {
         items: [
           {
             nombre: "Flan Natural",
-            descripcion: "De leche o coco.",
+            descripcion: "Flan de leche o coco.",
             precio: 210,
           },
           { nombre: 'Flan con Dulce de Leche "Conaprole"', precio: 230 },
@@ -512,7 +512,7 @@ export const cartaData = {
         items: [
           {
             nombre: "Crufi Max",
-            descripcion: "Dietético, 0 % azúcar.",
+            descripcion: "Dietético, sin azúcar agregada.",
             precio: 150,
           },
           { nombre: "Casatas Triples", precio: 170 },
@@ -551,7 +551,7 @@ export const cartaData = {
           { nombre: "Don Pascual Chardonnay Viognier", precio: 770 },
           {
             nombre: "Don Pascual Clásicos",
-            descripcion: "Botellas chicas, tintos.",
+            descripcion: "Botellas chicas, vinos tintos.",
             precio: 440,
           },
           // TODO: descripción pendiente (consultar restaurant).

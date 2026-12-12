@@ -20,7 +20,7 @@ export const deliveryData = {
           { nombre: "Muzzarella a la Provenzal", medioMetro: 700 },
           {
             nombre: "Del Monte",
-            descripcion: "Palmito y aceitunas.",
+            descripcion: "Palmitos y aceitunas.",
             medioMetro: 700,
           },
           {
@@ -163,7 +163,7 @@ export const deliveryData = {
       { nombre: "Camarón con Arroz", precio: 700 },
       {
         nombre: "Miniatura de Pescado",
-        descripcion: "Milanesa de pescado chica.",
+        descripcion: "Milanesa chica de pescado.",
         precio: 450,
       },
       { nombre: "Mejillones con arroz", precio: 600 },
@@ -267,7 +267,7 @@ export const deliveryData = {
       },
       {
         nombre: "Porción de Fritas",
-        descripcion: "Acompañamiento para el Baurú.",
+        descripcion: "Porción de papas fritas para acompañar el Baurú.",
         precio: 50,
       },
     ],
