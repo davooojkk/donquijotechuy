@@ -52,6 +52,7 @@ export const cartaData = {
             medioMetro: 910,
             porcion: 540,
           },
+          // TODO: descripción pendiente (consultar restaurant: cuáles son los 4 quesos).
           { nombre: "Muzzarella Cuatro Quesos", medioMetro: 870, porcion: 500 },
           { nombre: "Muzzarella Roquefort", medioMetro: 870, porcion: 500 },
           {
@@ -107,7 +108,8 @@ export const cartaData = {
           { nombre: "Pollo a las Brasas", descripcion: "Porción.", precio: 440 },
           {
             nombre: "Pamplona",
-            descripcion: "Acompañada de guarnición.",
+            descripcion:
+              "Milanesa rellena de jamón y queso. Acompañada de guarnición.",
             precio: 570,
           },
         ],
@@ -132,6 +134,7 @@ export const cartaData = {
           { nombre: "Boniato Glaseado", precio: 280 },
           { nombre: "Morrón al Ajillo", precio: 280 },
           { nombre: "Morrón con muzzarella", precio: 320 },
+          // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Morrón relleno", precio: 480 },
           { nombre: "Queso Parrillero al Orégano", precio: 360 },
         ],
@@ -141,12 +144,14 @@ export const cartaData = {
         items: [
           {
             nombre: 'Brasero "Don Quijote"',
-            descripcion: "Para 2 personas.",
+            descripcion:
+              "Asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla. Para 2 personas.",
             precio: 2250,
           },
           {
             nombre: 'Brasero "Don Quijote"',
-            descripcion: "Para 4 personas.",
+            descripcion:
+              "Asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla. Para 4 personas.",
             precio: 3250,
           },
         ],
@@ -195,8 +200,15 @@ export const cartaData = {
         items: [
           { nombre: "Cuatro Quesos" },
           { nombre: "Boloñesa" },
-          { nombre: "Salsa Rosa" },
-          { nombre: "Caruso" },
+          {
+            nombre: "Salsa Rosa",
+            descripcion: "Tomate y crema.",
+          },
+          {
+            nombre: "Caruso",
+            descripcion: "Crema, jamón y champiñones.",
+          },
+          // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Salsa Fileto" },
         ],
       },
@@ -207,11 +219,28 @@ export const cartaData = {
     tipo: "simple",
     items: [
       { nombre: "Medialuna", precio: 180 },
-      { nombre: "Sándwich Frío", precio: 260 },
-      { nombre: "Sándwich Caliente", precio: 290 },
+      {
+        nombre: "Sándwich Frío",
+        descripcion: "Jamón y queso.",
+        precio: 260,
+      },
+      {
+        nombre: "Sándwich Caliente",
+        descripcion: "Jamón y queso a la plancha.",
+        precio: 290,
+      },
       { nombre: "Sándwich con Muzzarella", precio: 340 },
-      { nombre: "Sándwich Napolitano", precio: 370 },
-      { nombre: "Sándwich Olímpico", precio: 410 },
+      {
+        nombre: "Sándwich Napolitano",
+        descripcion: "Jamón, queso y tomate.",
+        precio: 370,
+      },
+      {
+        nombre: "Sándwich Olímpico",
+        descripcion:
+          "Jamón, queso, huevo duro, lechuga, tomate y mayonesa.",
+        precio: 410,
+      },
 
       { nombre: "Pancho Común", precio: 200 },
       { nombre: "Pancho con Panceta", precio: 230 },
@@ -242,6 +271,7 @@ export const cartaData = {
         descripcion: "Acompañada de papas fritas.",
         precio: 540,
       },
+      // TODO: descripción pendiente (consultar restaurant).
       { nombre: "Milanesa Americana", precio: 720 },
 
       {
@@ -262,26 +292,34 @@ export const cartaData = {
 
       {
         nombre: "Entrecot Don Quijote",
+        // TODO: descripción pendiente (consultar restaurant).
         descripcion: "Para 1 persona.",
         precio: 830,
       },
       {
         nombre: "Entrecot Don Quijote",
+        // TODO: descripción pendiente (consultar restaurant).
         descripcion: "Para 2 personas.",
         precio: 1600,
       },
 
       {
         nombre: "Chivito al Plato",
-        descripcion: "A elección: carne o pollo.",
+        descripcion:
+          "A elección: carne o pollo. Jamón, muzzarella, panceta, huevo, lechuga y tomate.",
         precio: 660,
       },
       {
         nombre: "Chivito al Plato",
-        descripcion: "Para 2 personas.",
+        descripcion:
+          "Carne o pollo, jamón, muzzarella, panceta, huevo, lechuga y tomate. Para 2 personas.",
         precio: 1200,
       },
-      { nombre: "Chivito Canadiense", descripcion: "Al pan.", precio: 660 },
+      {
+        nombre: "Chivito Canadiense",
+        descripcion: "Al pan, con panceta.",
+        precio: 660,
+      },
 
       {
         nombre: "Pollo a la Crema de Mostaza",
@@ -301,23 +339,30 @@ export const cartaData = {
 
       {
         nombre: "Hamburguesa 'Don Quijote'",
+        // TODO: descripción pendiente (consultar restaurant).
         descripcion: "Servida al plato.",
         precio: 550,
       },
       {
         nombre: "Hamburguesa al Plato",
+        // TODO: descripción pendiente (consultar restaurant).
         descripcion: "Acompañada de papas fritas.",
         precio: 420,
       },
       {
         nombre: "Hamburguesa Casera Completa",
+        // TODO: descripción pendiente (consultar restaurant).
         descripcion: "Al pan, acompañada de papas fritas.",
         precio: 550,
       },
 
       { nombre: "Tortilla de papa con Cebolla", precio: 450 },
       { nombre: "Tortilla Española", precio: 520 },
-      { nombre: "Revuelto Gramajo", precio: 520 },
+      {
+        nombre: "Revuelto Gramajo",
+        descripcion: "Papas fritas, jamón, huevo, arvejas y morrón.",
+        precio: 520,
+      },
       { nombre: "Omelet Jamón y Queso", precio: 410 },
       { nombre: "Huevos fritos", precio: 50 },
     ],
@@ -346,7 +391,11 @@ export const cartaData = {
           { nombre: "Salmón a la crema de Limón", precio: 860 },
           { nombre: "Lenguado a la Plancha", precio: 660 },
           { nombre: "Lenguado al Roquefort", precio: 790 },
-          { nombre: "Miniatura de Cazón", precio: 550 },
+          {
+            nombre: "Miniatura de Cazón",
+            descripcion: "Milanesa chica de cazón.",
+            precio: 550,
+          },
         ],
       },
 
@@ -355,8 +404,16 @@ export const cartaData = {
           { nombre: "Camarón con Arroz", precio: 820 },
           { nombre: "Camarón al Ajillo", precio: 700 },
           { nombre: "Mejillón con Arroz", precio: 720 },
-          { nombre: "Risotto de Camarón", precio: 890 },
-          { nombre: "Rabas", precio: 560 },
+          {
+            nombre: "Risotto de Camarón",
+            descripcion: "Arroz cremoso con camarones.",
+            precio: 890,
+          },
+          {
+            nombre: "Rabas",
+            descripcion: "Anillos de calamar rebozados.",
+            precio: 560,
+          },
           { nombre: "Mejillones a la Provenzal", precio: 700 },
         ],
       },
@@ -372,16 +429,33 @@ export const cartaData = {
         descripcion:
           "Lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevos, cebolla y pepinos.",
       },
-      { nombre: "Mixta", precio: 230 },
-      { nombre: "Mixta con Cebolla", precio: 250 },
-      { nombre: "Rusa", precio: 260 },
+      {
+        nombre: "Mixta",
+        descripcion: "Lechuga y tomate.",
+        precio: 230,
+      },
+      {
+        nombre: "Mixta con Cebolla",
+        descripcion: "Lechuga, tomate y cebolla.",
+        precio: 250,
+      },
+      {
+        nombre: "Rusa",
+        descripcion: "Papa, zanahoria, arvejas y mayonesa.",
+        precio: 260,
+      },
       { nombre: "Zanahoria Rallada", precio: 170 },
       { nombre: "Tomate al eje con orégano", precio: 140 },
       { nombre: "Rúcula sola", precio: 230 },
       { nombre: "Mixta de Rúcula con Tomate", precio: 310 },
       { nombre: "Remolacha y Zanahoria", precio: 310 },
       { nombre: "Palmito, zanahoria y remolacha", precio: 370 },
-      { nombre: "César", precio: 520 },
+      {
+        nombre: "César",
+        descripcion: "Lechuga, crutones, queso parmesano y aderezo César.",
+        precio: 520,
+      },
+      // TODO: descripción pendiente (consultar restaurant).
       { nombre: "Primavera", precio: 520 },
       { nombre: "Vegetales Salteados", precio: 350 },
       {
@@ -423,8 +497,13 @@ export const cartaData = {
             precio: 210,
           },
           { nombre: 'Flan con Dulce de Leche "Conaprole"', precio: 230 },
-          { nombre: "Príncipe Humberto", precio: 250 },
+          {
+            nombre: "Príncipe Humberto",
+            descripcion: "Galletas, dulce de leche, crema y merengue.",
+            precio: 250,
+          },
           { nombre: "Torta 3x3", descripcion: "Helada.", precio: 250 },
+          // TODO: confirmar si el nombre correcto es "Ramona" o "Romana".
           { nombre: "Torta Romana", descripcion: "Helada.", precio: 250 },
         ],
       },
@@ -441,8 +520,16 @@ export const cartaData = {
           { nombre: "Barritas Crufi Max", precio: 150 },
           { nombre: "Copas Heladas", precio: 160 },
           { nombre: "Palitos de Agua", precio: 70 },
-          { nombre: "Sándwiches", precio: 170 },
-          { nombre: "Sándwich dietético", precio: 170 },
+          {
+            nombre: "Sándwiches",
+            descripcion: "Sándwich de helado.",
+            precio: 170,
+          },
+          {
+            nombre: "Sándwich dietético",
+            descripcion: "Sándwich de helado dietético.",
+            precio: 170,
+          },
           { nombre: "Cono helado", precio: 170 },
         ],
       },
@@ -467,6 +554,7 @@ export const cartaData = {
             descripcion: "Botellas chicas, tintos.",
             precio: 440,
           },
+          // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Medio y Medio Roldos", precio: 560 },
         ],
       },
