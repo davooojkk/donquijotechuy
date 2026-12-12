@@ -163,7 +163,7 @@ export const deliveryData = {
       { nombre: "Camarón con Arroz", precio: 700 },
       {
         nombre: "Miniatura de Pescado",
-        descripcion: "Milanesa de pescado en tamaño individual.",
+        descripcion: "Milanesa de pescado chica.",
         precio: 450,
       },
       { nombre: "Mejillones con arroz", precio: 600 },
@@ -227,7 +227,7 @@ export const deliveryData = {
       },
       {
         nombre: "Pancho Completo",
-        descripcion: "Panceta y muzzarella gratinada.",
+        descripcion: "Panceta y muzzarella gratinadas.",
         precio: 220,
       },
     ],
@@ -368,7 +368,7 @@ export const deliveryData = {
           {
             nombre: "Chivito al pan",
             descripcion:
-              "Chivito de carne con jamón, muzzarella, lechuga, tomate y mayonesa.",
+              "Chivito con carne, jamón, muzzarella, lechuga, tomate y mayonesa.",
             precio: 370,
           },
           {
@@ -505,7 +505,7 @@ export const deliveryData = {
       },
       {
         nombre: "Príncipe Humberto",
-        descripcion: "Postre de galletas, dulce de leche, crema y merengue.",
+        descripcion: "Postre de galletitas, dulce de leche, crema y merengue.",
         precio: 250,
       },
     ],

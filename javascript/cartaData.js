@@ -247,7 +247,7 @@ export const cartaData = {
       { nombre: "Pancho con Muzzarella", precio: 230 },
       {
         nombre: "Pancho Completo",
-        descripcion: "Pancho con panceta y muzzarella gratinada.",
+        descripcion: "Pancho con panceta y muzzarella gratinadas.",
         precio: 270,
       },
 
@@ -306,13 +306,13 @@ export const cartaData = {
       {
         nombre: "Chivito al Plato",
         descripcion:
-          "Chivito de carne o pollo con jamón, muzzarella, panceta, huevo, lechuga y tomate.",
+          "Chivito con carne o pollo, jamón, muzzarella, panceta, huevo, lechuga y tomate.",
         precio: 660,
       },
       {
         nombre: "Chivito al Plato",
         descripcion:
-          "Chivito de carne o pollo con jamón, muzzarella, panceta, huevo, lechuga y tomate. Para 2 personas.",
+          "Chivito con carne o pollo, jamón, muzzarella, panceta, huevo, lechuga y tomate. Para 2 personas.",
         precio: 1200,
       },
       {
@@ -393,7 +393,7 @@ export const cartaData = {
           { nombre: "Lenguado al Roquefort", precio: 790 },
           {
             nombre: "Miniatura de Cazón",
-            descripcion: "Milanesa de cazón en tamaño individual.",
+            descripcion: "Milanesa de cazón chica.",
             precio: 550,
           },
         ],
@@ -499,7 +499,7 @@ export const cartaData = {
           { nombre: 'Flan con Dulce de Leche "Conaprole"', precio: 230 },
           {
             nombre: "Príncipe Humberto",
-            descripcion: "Postre de galletas, dulce de leche, crema y merengue.",
+            descripcion: "Postre de galletitas, dulce de leche, crema y merengue.",
             precio: 250,
           },
           { nombre: "Torta 3x3", descripcion: "Torta helada.", precio: 250 },
