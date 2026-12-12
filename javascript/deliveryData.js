@@ -5,8 +5,8 @@ export const deliveryData = {
     subcategorias: {
       Tradicionales: {
         items: [
-          { nombre: "Muzzarella", medioMetro: 500 },
-          { nombre: "Muzzarella con Jamón", medioMetro: 600 },
+          { nombre: "Muzzarella", medioMetro: 600 },
+          { nombre: "Muzzarella con Jamón", medioMetro: 700 },
           { nombre: "Muzzarella con Panceta", medioMetro: 600 },
           { nombre: "Muzzarella con Aceitunas", medioMetro: 600 },
           { nombre: "Muzzarella con Palmitos", medioMetro: 600 },
@@ -42,7 +42,7 @@ export const deliveryData = {
       },
       Especiales: {
         items: [
-          { nombre: "Muzzarella 4 Quesos", medioMetro: 680 },
+          { nombre: "Muzzarella 4 Quesos", medioMetro: 780 },
           { nombre: "Muzzarella con Roquefort", medioMetro: 680 },
           {
             nombre: "Norteña",
@@ -76,7 +76,7 @@ export const deliveryData = {
       },
       "Súper Especiales": {
         items: [
-          { nombre: "Muzzarella con Camarón", medioMetro: 750 },
+          { nombre: "Muzzarella con Camarón", medioMetro: 850 },
           {
             nombre: "Muzzarella Don Quijote",
             descripcion: "Jamón, aceitunas, panceta, huevo frito y morrón rojo.",
@@ -95,28 +95,28 @@ export const deliveryData = {
           {
             nombre: "Asado",
             descripcion: "Acompañado de guarnición.",
-            precio: 500,
+            precio: 600,
           },
           {
             nombre: "Entrecot",
             descripcion: "Acompañado de guarnición.",
-            precio: 600,
+            precio: 700,
           },
-          { nombre: "Entrecot con 'Champi'", precio: 650 },
+          { nombre: "Entrecot con 'Champi'", precio: 750 },
           { nombre: "Entrecot con Pimienta", precio: 650 },
           { nombre: "Entrecot con Mostaza", precio: 650 },
           {
             nombre: "Muslo",
             descripcion: "Acompañado de guarnición.",
-            precio: 400,
+            precio: 450,
           },
           {
             nombre: "Entrecot para Uno",
             descripcion:
               "Incluye ensaladas rusa y mixta, arroz, jamón, huevo, muzzarella y papas.",
-            precio: 700,
+            precio: 800,
           },
-          { nombre: "Entrecot a la Pizza", precio: 650 },
+          { nombre: "Entrecot a la Pizza", precio: 750 },
         ],
       },
       "Para Compartir": {
@@ -125,19 +125,19 @@ export const deliveryData = {
             nombre: "Entrecot para Dos",
             descripcion:
               "Incluye ensaladas rusa y mixta, arroz, jamón, huevo, muzzarella y papas.",
-            precio: 1300,
+            precio: 1400,
           },
           {
             nombre: "Brasero para Dos",
             descripcion:
               "Asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla.",
-            precio: 1800,
+            precio: 2050,
           },
           {
             nombre: "Brasero para Cuatro",
             descripcion:
               "Asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla.",
-            precio: 2700,
+            precio: 2900,
           },
         ],
       },
@@ -146,10 +146,10 @@ export const deliveryData = {
   MARISCOS: {
     tipo: "simple",
     items: [
-      { nombre: "Camarón con Arroz", precio: 650 },
-      { nombre: "Miniatura de Pescado", precio: 400 },
-      { nombre: "Mejillones con arroz", precio: 550 },
-      { nombre: "Milanesa de Pescado", precio: 480 },
+      { nombre: "Camarón con Arroz", precio: 700 },
+      { nombre: "Miniatura de Pescado", precio: 450 },
+      { nombre: "Mejillones con arroz", precio: 600 },
+      { nombre: "Milanesa de Pescado", precio: 510 },
       {
         nombre: "Lenguado a la Plancha",
         descripcion: "Acompañado de guarnición.",
@@ -170,37 +170,37 @@ export const deliveryData = {
   SANDWICH: {
     tipo: "simple",
     items: [
-      { nombre: "Sándwich Frío", precio: 180 },
-      { nombre: "Sándwich Caliente", precio: 200 },
-      { nombre: "Sándwich Napolitano", precio: 280 },
-      { nombre: "Sándwich Olímpico", precio: 300 },
-      { nombre: "Sándwich con Muzzarella", precio: 250 },
-      { nombre: "Sándwich Don Quijote", precio: 350 },
+      { nombre: "Sándwich Frío", precio: 200 },
+      { nombre: "Sándwich Caliente", precio: 220 },
+      { nombre: "Sándwich Napolitano", precio: 300 },
+      { nombre: "Sándwich Olímpico", precio: 380 },
+      { nombre: "Sándwich con Muzzarella", precio: 270 },
+      { nombre: "Sándwich Don Quijote", precio: 370 },
     ],
   },
   PANCHOS: {
     tipo: "simple",
     items: [
-      { nombre: "Pancho", precio: 150 },
-      { nombre: "Pancho con Muzzarella", precio: 170 },
-      { nombre: "Pancho con Panceta", precio: 170 },
-      { nombre: "Pancho Porteño", precio: 170 },
-      { nombre: "Pancho Completo", precio: 200 },
+      { nombre: "Pancho", precio: 170 },
+      { nombre: "Pancho con Muzzarella", precio: 190 },
+      { nombre: "Pancho con Panceta", precio: 190 },
+      { nombre: "Pancho Porteño", precio: 190 },
+      { nombre: "Pancho Completo", precio: 220 },
     ],
   },
   BAURU: {
     tipo: "simple",
     items: [
-      { nombre: "Baurú Carne o Pollo", precio: 250 },
-      { nombre: "Baurú Pancho", precio: 280 },
+      { nombre: "Baurú Carne o Pollo", precio: 270 },
+      { nombre: "Baurú Pancho", precio: 310 },
       {
         nombre: "Baurú Don Quijote",
         descripcion:
           "Mayonesa, kétchup, mostaza, lechuga, tomate, choclo, arvejas, jamón, queso, huevo, carne, pollo, calabresa y panceta.",
-        precio: 330,
+        precio: 350,
       },
-      { nombre: "Baurú Calabresa", precio: 280 },
-      { nombre: "Baurú Corazón de Pollo", precio: 300 },
+      { nombre: "Baurú Calabresa", precio: 310 },
+      { nombre: "Baurú Corazón de Pollo", precio: 310 },
       {
         nombre: "Porción de Fritas",
         descripcion: "Acompañamiento para el Baurú.",
@@ -234,17 +234,17 @@ export const deliveryData = {
     subcategorias: {
       Hamburguesas: {
         items: [
-          { nombre: "Hamburguesa al Pan", precio: 350 },
-          { nombre: "Hamburguesa Completa", precio: 370 },
+          { nombre: "Hamburguesa al Pan", precio: 360 },
+          { nombre: "Hamburguesa Completa", precio: 390 },
           {
             nombre: "Hamburguesa Completa",
             descripcion: "Acompañada de papas fritas.",
-            precio: 420,
+            precio: 460,
           },
           {
             nombre: "Hamburguesa Kids",
             descripcion: "Acompañada de papas fritas.",
-            precio: 280,
+            precio: 310,
           },
         ],
       },
@@ -253,42 +253,42 @@ export const deliveryData = {
           {
             nombre: "Milanesa Napolitana",
             descripcion: "Acompañada de guarnición.",
-            precio: 450,
+            precio: 480,
           },
           {
             nombre: "Milanesa Napolitana",
             descripcion: "Para 2 personas. Acompañada de guarnición.",
-            precio: 880,
+            precio: 910,
           },
           {
             nombre: "Milanesa",
             descripcion: "A elección: carne o pollo. Acompañada de guarnición.",
-            precio: 380,
+            precio: 410,
           },
-          { nombre: "Milanesa al Pan", precio: 380 },
-          { nombre: "Milanesa al Pan Completa", precio: 400 },
+          { nombre: "Milanesa al Pan", precio: 410 },
+          { nombre: "Milanesa al Pan Completa", precio: 430 },
           {
             nombre: "Milanesa al Pan Completa",
             descripcion: "Acompañada de papas fritas.",
-            precio: 450,
+            precio: 480,
           },
         ],
       },
       Chivitos: {
         items: [
-          { nombre: "Chivito al pan", precio: 350 },
-          { nombre: "Chivito Canadiense", precio: 480 },
+          { nombre: "Chivito al pan", precio: 370 },
+          { nombre: "Chivito Canadiense", precio: 510 },
           {
             nombre: "Chivito para Uno",
             descripcion:
               "Incluye ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
-            precio: 480,
+            precio: 510,
           },
           {
             nombre: "Chivito para Dos",
             descripcion:
               "Incluye ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
-            precio: 900,
+            precio: 1020,
           },
         ],
       },
@@ -319,24 +319,24 @@ export const deliveryData = {
   GUARNICIONES: {
     tipo: "simple",
     items: [
-      { nombre: "Fritas", precio: 200 },
-      { nombre: "Fritas Champi", precio: 250 },
-      { nombre: "Fritas Cuatro Quesos", precio: 250 },
-      { nombre: "Fritas Cheddar", precio: 250 },
-      { nombre: "Fritas Don Quijote", precio: 350 },
-      { nombre: "Papas Noisette", precio: 250 },
-      { nombre: "Fritas con Cheddar y Panceta", precio: 280 },
+      { nombre: "Fritas", precio: 220 },
+      { nombre: "Fritas Champi", precio: 270 },
+      { nombre: "Fritas Cuatro Quesos", precio: 270 },
+      { nombre: "Fritas Cheddar", precio: 270 },
+      { nombre: "Fritas Don Quijote", precio: 380 },
+      { nombre: "Papas Noisette", precio: 260 },
+      { nombre: "Fritas con Cheddar y Panceta", precio: 310 },
     ],
   },
   ENSALADAS: {
     tipo: "simple",
     items: [
-      { nombre: "Don Quijote", precio: 350 },
-      { nombre: "Ensalada César", precio: 400 },
-      { nombre: "Remolacha y Zanahoria", precio: 230 },
-      { nombre: "Ensalada Primavera", precio: 400 },
-      { nombre: "Rúcula y Tomate", precio: 240 },
-      { nombre: "Palmito, Zanahoria y Remolacha", precio: 280 },
+      { nombre: "Don Quijote", precio: 380 },
+      { nombre: "Ensalada César", precio: 430 },
+      { nombre: "Remolacha y Zanahoria", precio: 250 },
+      { nombre: "Ensalada Primavera", precio: 430 },
+      { nombre: "Rúcula y Tomate", precio: 260 },
+      { nombre: "Palmito, Zanahoria y Remolacha", precio: 310 },
       {
         nombre: "Ensalada Mixta",
         descripcion: "Lechuga y tomate.",
@@ -348,23 +348,23 @@ export const deliveryData = {
   BEBIDAS: {
     tipo: "simple",
     items: [
-      { nombre: "Cerveza Litro", precio: 250 },
-      { nombre: "Zillertal Litro", precio: 280 },
-      { nombre: "Stella Artois Litro", precio: 280 },
-      { nombre: "Coca Cola 2L", precio: 120 },
-      { nombre: "Refresco Línea Pepsi 600ml", precio: 80 },
-      { nombre: "Agua Salus", precio: 60 },
-      { nombre: "Salus Saborizada", precio: 70 },
+      { nombre: "Cerveza Litro", precio: 280 },
+      { nombre: "Zillertal Litro", precio: 310 },
+      { nombre: "Stella Artois Litro", precio: 310 },
+      { nombre: "Coca Cola 2L", precio: 130 },
+      { nombre: "Refresco Línea Pepsi 600ml", precio: 90 },
+      { nombre: "Agua Salus", precio: 80 },
+      { nombre: "Salus Saborizada", precio: 90 },
     ],
   },
   POSTRES: {
     tipo: "simple",
     items: [
-      { nombre: "Torta 3X3", precio: 230 },
+      { nombre: "Torta 3X3", precio: 250 },
       { nombre: "Flan", precio: 180 },
       { nombre: "Flan con Dulce", precio: 200 },
-      { nombre: "Torta Ramona", precio: 230 },
-      { nombre: "Príncipe Humberto", precio: 230 },
+      { nombre: "Torta Ramona", precio: 250 },
+      { nombre: "Príncipe Humberto", precio: 250 },
     ],
   },
 };
