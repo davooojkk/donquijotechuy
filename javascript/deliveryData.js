@@ -52,7 +52,7 @@ export const deliveryData = {
           },
           {
             nombre: "Pollo Catupiry",
-            descripcion: "Pollo con queso crema Catupiry.",
+            descripcion: "Pollo con crema de queso Catupiry.",
             medioMetro: 680,
           },
           {
@@ -109,7 +109,7 @@ export const deliveryData = {
           },
           {
             nombre: "Entrecot con 'Champi'",
-            descripcion: "Con crema de champiñones.",
+            descripcion: "Bañado en crema de champiñones.",
             precio: 750,
           },
           { nombre: "Entrecot con Pimienta", precio: 650 },
@@ -122,13 +122,13 @@ export const deliveryData = {
           {
             nombre: "Entrecot para Uno",
             descripcion:
-              "Incluye ensaladas rusa y mixta, arroz, jamón, huevo, muzzarella y papas.",
+              "Acompañado de ensaladas rusa y mixta, arroz, jamón, huevo, muzzarella y papas.",
             precio: 800,
           },
           {
             nombre: "Entrecot a la Pizza",
             descripcion:
-              "Cubierto con salsa de tomate, jamón y muzzarella.",
+              "Cubierto con salsa de tomate, jamón cocido y muzzarella gratinada.",
             precio: 750,
           },
         ],
@@ -138,19 +138,19 @@ export const deliveryData = {
           {
             nombre: "Entrecot para Dos",
             descripcion:
-              "Incluye ensaladas rusa y mixta, arroz, jamón, huevo, muzzarella y papas.",
+              "Acompañado de ensaladas rusa y mixta, arroz, jamón, huevo, muzzarella y papas.",
             precio: 1400,
           },
           {
             nombre: "Brasero para Dos",
             descripcion:
-              "Asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla.",
+              "Parrillada con asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla.",
             precio: 2050,
           },
           {
             nombre: "Brasero para Cuatro",
             descripcion:
-              "Asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla.",
+              "Parrillada con asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla.",
             precio: 2900,
           },
         ],
@@ -163,7 +163,7 @@ export const deliveryData = {
       { nombre: "Camarón con Arroz", precio: 700 },
       {
         nombre: "Miniatura de Pescado",
-        descripcion: "Milanesa chica de pescado.",
+        descripcion: "Milanesa de pescado en tamaño individual.",
         precio: 450,
       },
       { nombre: "Mejillones con arroz", precio: 600 },
@@ -190,23 +190,23 @@ export const deliveryData = {
     items: [
       {
         nombre: "Sándwich Frío",
-        descripcion: "Jamón y queso.",
+        descripcion: "Jamón cocido y queso.",
         precio: 200,
       },
       {
         nombre: "Sándwich Caliente",
-        descripcion: "Jamón y queso a la plancha.",
+        descripcion: "Jamón cocido y queso, tostado a la plancha.",
         precio: 220,
       },
       {
         nombre: "Sándwich Napolitano",
-        descripcion: "Jamón, queso y tomate.",
+        descripcion: "Jamón cocido, queso y tomate fresco.",
         precio: 300,
       },
       {
         nombre: "Sándwich Olímpico",
         descripcion:
-          "Jamón, queso, huevo duro, lechuga, tomate y mayonesa.",
+          "Jamón cocido, queso, huevo duro, lechuga, tomate y mayonesa.",
         precio: 380,
       },
       { nombre: "Sándwich con Muzzarella", precio: 270 },
@@ -222,12 +222,12 @@ export const deliveryData = {
       { nombre: "Pancho con Panceta", precio: 190 },
       {
         nombre: "Pancho Porteño",
-        descripcion: "Cubierto con jamón y queso gratinados.",
+        descripcion: "Pancho gratinado con jamón y queso.",
         precio: 190,
       },
       {
         nombre: "Pancho Completo",
-        descripcion: "Panceta y muzzarella.",
+        descripcion: "Panceta y muzzarella gratinada.",
         precio: 220,
       },
     ],
@@ -238,31 +238,31 @@ export const deliveryData = {
       {
         nombre: "Baurú Carne o Pollo",
         descripcion:
-          "Pan, carne o pollo, queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Baurú de carne o pollo con queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 270,
       },
       {
         nombre: "Baurú Pancho",
         descripcion:
-          "Pan, pancho, queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Baurú de pancho con queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
         nombre: "Baurú Don Quijote",
         descripcion:
-          "Mayonesa, kétchup, mostaza, lechuga, tomate, choclo, arvejas, jamón, queso, huevo, carne, pollo, calabresa y panceta.",
+          "Baurú completo con carne, pollo, jamón, queso, huevo, calabresa, panceta, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 350,
       },
       {
         nombre: "Baurú Calabresa",
         descripcion:
-          "Pan, calabresa, queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Baurú de calabresa con queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
         nombre: "Baurú Corazón de Pollo",
         descripcion:
-          "Pan, corazón de pollo, queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Baurú de corazón de pollo con queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
@@ -279,12 +279,12 @@ export const deliveryData = {
         items: [
           {
             nombre: "Sorrentinos",
-            descripcion: "Rellenos de jamón y queso.",
+            descripcion: "Pasta rellena de jamón y queso.",
             precio: 520,
           },
           {
             nombre: "Raviolones",
-            descripcion: "Rellenos de verduras.",
+            descripcion: "Pasta rellena de verduras.",
             precio: 500,
           },
           { nombre: "Espagueti", precio: 300 },
@@ -296,13 +296,13 @@ export const deliveryData = {
           { nombre: "Cuatro Quesos" },
           {
             nombre: "Caruso",
-            descripcion: "Crema, jamón y champiñones.",
+            descripcion: "Salsa cremosa con jamón y champiñones.",
           },
           // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Fileto" },
           {
             nombre: "Rosa",
-            descripcion: "Tomate y crema.",
+            descripcion: "Salsa de tomate y crema.",
           },
         ],
       },
@@ -316,13 +316,13 @@ export const deliveryData = {
           { nombre: "Hamburguesa al Pan", precio: 360 },
           {
             nombre: "Hamburguesa Completa",
-            descripcion: "Lechuga, tomate, jamón, queso y huevo.",
+            descripcion: "Hamburguesa con lechuga, tomate, jamón cocido, queso y huevo.",
             precio: 390,
           },
           {
             nombre: "Hamburguesa Completa",
             descripcion:
-              "Lechuga, tomate, jamón, queso y huevo. Acompañada de papas fritas.",
+              "Hamburguesa con lechuga, tomate, jamón cocido, queso y huevo. Acompañada de papas fritas.",
             precio: 460,
           },
           {
@@ -352,13 +352,13 @@ export const deliveryData = {
           { nombre: "Milanesa al Pan", precio: 410 },
           {
             nombre: "Milanesa al Pan Completa",
-            descripcion: "Con jamón, queso, lechuga y tomate.",
+            descripcion: "Milanesa al pan con jamón, queso, lechuga y tomate.",
             precio: 430,
           },
           {
             nombre: "Milanesa al Pan Completa",
             descripcion:
-              "Con jamón, queso, lechuga y tomate. Acompañada de papas fritas.",
+              "Milanesa al pan con jamón, queso, lechuga y tomate. Acompañada de papas fritas.",
             precio: 480,
           },
         ],
@@ -368,24 +368,24 @@ export const deliveryData = {
           {
             nombre: "Chivito al pan",
             descripcion:
-              "Carne, jamón, muzzarella, lechuga, tomate y mayonesa.",
+              "Chivito de carne con jamón, muzzarella, lechuga, tomate y mayonesa.",
             precio: 370,
           },
           {
             nombre: "Chivito Canadiense",
-            descripcion: "Al pan, con panceta.",
+            descripcion: "Chivito al pan con panceta.",
             precio: 510,
           },
           {
             nombre: "Chivito para Uno",
             descripcion:
-              "Incluye ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
+              "Acompañado de ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
             precio: 510,
           },
           {
             nombre: "Chivito para Dos",
             descripcion:
-              "Incluye ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
+              "Acompañado de ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
             precio: 1020,
           },
         ],
@@ -407,7 +407,7 @@ export const deliveryData = {
           },
           {
             nombre: "Gramajo",
-            descripcion: "Papas fritas, jamón, huevo, arvejas y morrón.",
+            descripcion: "Revuelto de papas fritas, jamón, huevo, arvejas y morrón.",
             precio: 400,
           },
           {
@@ -425,7 +425,7 @@ export const deliveryData = {
       { nombre: "Fritas", precio: 220 },
       {
         nombre: "Fritas Champi",
-        descripcion: "Con crema de champiñones.",
+        descripcion: "Papas fritas con crema de champiñones.",
         precio: 270,
       },
       { nombre: "Fritas Cuatro Quesos", precio: 270 },
@@ -434,7 +434,7 @@ export const deliveryData = {
       { nombre: "Fritas Don Quijote", precio: 380 },
       {
         nombre: "Papas Noisette",
-        descripcion: "Bolitas de papa.",
+        descripcion: "Bolitas de papa crocantes.",
         precio: 260,
       },
       { nombre: "Fritas con Cheddar y Panceta", precio: 310 },
@@ -446,12 +446,12 @@ export const deliveryData = {
       {
         nombre: "Don Quijote",
         descripcion:
-          "Lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevos, cebolla y pepinos.",
+          "Combinado de lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevo, cebolla y pepino.",
         precio: 380,
       },
       {
         nombre: "Ensalada César",
-        descripcion: "Lechuga, crutones, queso parmesano y aderezo César.",
+        descripcion: "Lechuga, crutones de pan, queso parmesano y aderezo César.",
         precio: 430,
       },
       { nombre: "Remolacha y Zanahoria", precio: 250 },
@@ -461,12 +461,12 @@ export const deliveryData = {
       { nombre: "Palmito, Zanahoria y Remolacha", precio: 310 },
       {
         nombre: "Ensalada Mixta",
-        descripcion: "Lechuga y tomate.",
+        descripcion: "Lechuga y tomate frescos.",
         precio: 180,
       },
       {
         nombre: "Ensalada Rusa",
-        descripcion: "Papa, zanahoria, arvejas y mayonesa.",
+        descripcion: "Ensalada de papa, zanahoria y arvejas con mayonesa.",
         precio: 200,
       },
     ],
@@ -488,24 +488,24 @@ export const deliveryData = {
     items: [
       {
         nombre: "Torta 3X3",
-        descripcion: "Helada.",
+        descripcion: "Torta helada.",
         precio: 250,
       },
       { nombre: "Flan", precio: 180 },
       {
         nombre: "Flan con Dulce",
-        descripcion: "Con dulce de leche.",
+        descripcion: "Flan con dulce de leche.",
         precio: 200,
       },
       // TODO: confirmar si el nombre correcto es "Ramona" o "Romana".
       {
         nombre: "Torta Ramona",
-        descripcion: "Helada.",
+        descripcion: "Torta helada.",
         precio: 250,
       },
       {
         nombre: "Príncipe Humberto",
-        descripcion: "Galletas, dulce de leche, crema y merengue.",
+        descripcion: "Postre de galletas, dulce de leche, crema y merengue.",
         precio: 250,
       },
     ],
