@@ -357,10 +357,14 @@ export const cartaData = {
       },
 
       { nombre: "Tortilla de papa con Cebolla", precio: 450 },
-      { nombre: "Tortilla Española", precio: 520 },
+      {
+        nombre: "Tortilla Española",
+        descripcion: "Cebolla, morrón y chorizo.",
+        precio: 520,
+      },
       {
         nombre: "Revuelto Gramajo",
-        descripcion: "Revuelto de papas fritas, jamón, huevo, arvejas y morrón.",
+        descripcion: "Revuelto de papas fritas, jamón, huevo, arvejas, morrón, cebolla y panceta.",
         precio: 520,
       },
       { nombre: "Omelet Jamón y Queso", precio: 410 },

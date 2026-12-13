@@ -381,7 +381,11 @@ export const deliveryData = {
       Tortillas: {
         items: [
           { nombre: "Tortilla con Cebolla", precio: 300 },
-          { nombre: "Tortilla Española", precio: 350 },
+          {
+            nombre: "Tortilla Española",
+            descripcion: "Cebolla, morrón y chorizo.",
+            precio: 350,
+          },
           // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Tortilla Don Quijote", precio: 420 },
         ],
@@ -395,7 +399,7 @@ export const deliveryData = {
           },
           {
             nombre: "Gramajo",
-            descripcion: "Revuelto de papas fritas, jamón, huevo, arvejas y morrón.",
+            descripcion: "Revuelto de papas fritas, jamón, huevo, arvejas, morrón, cebolla y panceta.",
             precio: 400,
           },
           {
