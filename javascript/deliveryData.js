@@ -44,48 +44,48 @@ export const deliveryData = {
         items: [
           // TODO: descripción pendiente (consultar restaurant: cuáles son los 4 quesos).
           { nombre: "Muzzarella 4 Quesos", medioMetro: 780 },
-          { nombre: "Muzzarella con Roquefort", medioMetro: 680 },
+          { nombre: "Muzzarella con Roquefort", medioMetro: 780 },
           {
             nombre: "Norteña",
             descripcion: "Panceta, jamón y huevo cocido.",
-            medioMetro: 680,
+            medioMetro: 780,
           },
           {
             nombre: "Pollo Catupiry",
             descripcion: "Pollo con crema de queso Catupiry.",
-            medioMetro: 680,
+            medioMetro: 780,
           },
           {
             nombre: "Portuguesa",
             descripcion: "Jamón, morrón, cebolla, aceitunas y huevo.",
-            medioMetro: 680,
+            medioMetro: 780,
           },
-          { nombre: "Rúcula y Tomate", medioMetro: 680 },
+          { nombre: "Rúcula y Tomate", medioMetro: 780 },
           {
             nombre: "Gauchita",
             descripcion: "Panceta y queso Catupiry.",
-            medioMetro: 680,
+            medioMetro: 780,
           },
           {
             nombre: "Vegetariana",
             descripcion: "Rúcula, tomate, palmito y morrón.",
-            medioMetro: 680,
+            medioMetro: 780,
           },
-          { nombre: "Muzzarella con Champiñones", medioMetro: 680 },
+          { nombre: "Muzzarella con Champiñones", medioMetro: 780 },
           {
             nombre: "Granjera",
             descripcion: "Panceta, cebolla y huevo cocido.",
-            medioMetro: 680,
+            medioMetro: 780,
           },
         ],
       },
       "Súper Especiales": {
         items: [
-          { nombre: "Muzzarella con Camarón", medioMetro: 850 },
+          { nombre: "Muzzarella con Camarón", medioMetro: 780 },
           {
             nombre: "Muzzarella Don Quijote",
             descripcion: "Jamón, aceitunas, panceta, huevo frito y morrón rojo.",
-            medioMetro: 750,
+            medioMetro: 780,
           },
         ],
       },
