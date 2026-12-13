@@ -167,17 +167,17 @@ export const deliveryData = {
       {
         nombre: "Lenguado a la Plancha",
         descripcion: "Acompañado de guarnición.",
-        precio: 550,
+        precio: 650,
       },
       {
         nombre: "Salmón a la Plancha",
         descripcion: "Preparado con manteca y alcaparras o al limón.",
-        precio: 750,
+        precio: 850,
       },
       {
         nombre: "Cazón a la Plancha",
         descripcion: "Acompañado de guarnición.",
-        precio: 500,
+        precio: 600,
       },
     ],
   },
@@ -380,17 +380,17 @@ export const deliveryData = {
       },
       Tortillas: {
         items: [
-          { nombre: "Tortilla con Cebolla", precio: 300 },
+          { nombre: "Tortilla con Cebolla", precio: 320 },
           {
             nombre: "Tortilla Española",
             descripcion: "Cebolla, morrón y chorizo.",
-            precio: 350,
+            precio: 370,
           },
           {
             nombre: "Tortilla Don Quijote",
             descripcion:
               "Lechuga, crutones de pan, queso parmesano y aderezo César.",
-            precio: 420,
+            precio: 450,
           },
         ],
       },
@@ -399,12 +399,12 @@ export const deliveryData = {
           {
             nombre: "Nuggets",
             descripcion: "Acompañados de papas fritas.",
-            precio: 350,
+            precio: 370,
           },
           {
             nombre: "Gramajo",
             descripcion: "Revuelto de papas fritas, jamón, huevo, arvejas, morrón, cebolla y panceta.",
-            precio: 400,
+            precio: 450,
           },
           {
             nombre: "Pollo",
@@ -458,7 +458,7 @@ export const deliveryData = {
       {
         nombre: "Ensalada Mixta",
         descripcion: "Lechuga y tomate frescos.",
-        precio: 180,
+        precio: 200,
       },
       {
         nombre: "Ensalada Rusa",
