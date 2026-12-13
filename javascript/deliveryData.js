@@ -386,8 +386,12 @@ export const deliveryData = {
             descripcion: "Cebolla, morrón y chorizo.",
             precio: 350,
           },
-          // TODO: descripción pendiente (consultar restaurant).
-          { nombre: "Tortilla Don Quijote", precio: 420 },
+          {
+            nombre: "Tortilla Don Quijote",
+            descripcion:
+              "Lechuga, crutones de pan, queso parmesano y aderezo César.",
+            precio: 420,
+          },
         ],
       },
       Otros: {
