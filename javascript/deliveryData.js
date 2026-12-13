@@ -186,23 +186,23 @@ export const deliveryData = {
     items: [
       {
         nombre: "Sándwich Frío",
-        descripcion: "Jamón cocido y queso.",
+        descripcion: "Jamón y queso.",
         precio: 200,
       },
       {
         nombre: "Sándwich Caliente",
-        descripcion: "Jamón cocido y queso, tostado a la plancha.",
+        descripcion: "Jamón y queso, tostado a la plancha.",
         precio: 220,
       },
       {
         nombre: "Sándwich Napolitano",
-        descripcion: "Jamón cocido, queso y tomate fresco.",
+        descripcion: "Jamón, queso y tomate fresco.",
         precio: 300,
       },
       {
         nombre: "Sándwich Olímpico",
         descripcion:
-          "Jamón cocido, queso, huevo duro, lechuga, tomate, aceitunas y mayonesa.",
+          "Jamón, queso, huevo duro, lechuga, tomate, aceitunas y mayonesa.",
         precio: 380,
       },
       { nombre: "Sándwich con Muzzarella", precio: 270 },
@@ -367,13 +367,13 @@ export const deliveryData = {
           {
             nombre: "Chivito para Uno",
             descripcion:
-              "Acompañado de ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
+              "Ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
             precio: 510,
           },
           {
             nombre: "Chivito para Dos",
             descripcion:
-              "Acompañado de ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
+              "Ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
             precio: 1020,
           },
         ],

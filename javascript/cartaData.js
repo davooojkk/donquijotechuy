@@ -221,24 +221,24 @@ export const cartaData = {
       { nombre: "Medialuna", precio: 180 },
       {
         nombre: "Sándwich Frío",
-        descripcion: "Jamón cocido y queso.",
+        descripcion: "Jamón y queso.",
         precio: 260,
       },
       {
         nombre: "Sándwich Caliente",
-        descripcion: "Jamón cocido y queso, tostado a la plancha.",
+        descripcion: "Jamón y queso, tostado a la plancha.",
         precio: 290,
       },
       { nombre: "Sándwich con Muzzarella", precio: 340 },
       {
         nombre: "Sándwich Napolitano",
-        descripcion: "Jamón cocido, queso y tomate fresco.",
+        descripcion: "Jamón, queso y tomate fresco.",
         precio: 370,
       },
       {
         nombre: "Sándwich Olímpico",
         descripcion:
-          "Jamón cocido, queso, huevo duro, lechuga, tomate, aceitunas y mayonesa.",
+          "Jamón, queso, huevo duro, lechuga, tomate, aceitunas y mayonesa.",
         precio: 410,
       },
 
