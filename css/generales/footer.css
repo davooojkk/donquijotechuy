@@ -22,6 +22,8 @@
 
 .site-footer__credit a {
   color: var(--a5);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .site-footer__links {
