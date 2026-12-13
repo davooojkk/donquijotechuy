@@ -161,11 +161,7 @@ export const deliveryData = {
     tipo: "simple",
     items: [
       { nombre: "Camarón con Arroz", precio: 700 },
-      {
-        nombre: "Miniatura de Pescado",
-        descripcion: "Milanesa chica de pescado.",
-        precio: 450,
-      },
+      { nombre: "Miniatura de Pescado", precio: 450 },
       { nombre: "Mejillones con arroz", precio: 600 },
       { nombre: "Milanesa de Pescado", precio: 510 },
       {
@@ -206,7 +202,7 @@ export const deliveryData = {
       {
         nombre: "Sándwich Olímpico",
         descripcion:
-          "Jamón cocido, queso, huevo duro, lechuga, tomate y mayonesa.",
+          "Jamón cocido, queso, huevo duro, lechuga, tomate, aceitunas y mayonesa.",
         precio: 380,
       },
       { nombre: "Sándwich con Muzzarella", precio: 270 },
@@ -238,13 +234,13 @@ export const deliveryData = {
       {
         nombre: "Baurú Carne o Pollo",
         descripcion:
-          "Baurú de carne o pollo con queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Baurú de carne o pollo con jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 270,
       },
       {
         nombre: "Baurú Pancho",
         descripcion:
-          "Baurú de pancho con queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Baurú de pancho con jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
@@ -256,13 +252,13 @@ export const deliveryData = {
       {
         nombre: "Baurú Calabresa",
         descripcion:
-          "Baurú de calabresa con queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Baurú de calabresa con jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
         nombre: "Baurú Corazón de Pollo",
         descripcion:
-          "Baurú de corazón de pollo con queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Baurú de corazón de pollo con jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
@@ -277,16 +273,8 @@ export const deliveryData = {
     subcategorias: {
       Pastas: {
         items: [
-          {
-            nombre: "Sorrentinos",
-            descripcion: "Pasta rellena de jamón y queso.",
-            precio: 520,
-          },
-          {
-            nombre: "Raviolones",
-            descripcion: "Pasta rellena de verduras.",
-            precio: 500,
-          },
+          { nombre: "Sorrentinos", precio: 520 },
+          { nombre: "Raviolones", precio: 500 },
           { nombre: "Espagueti", precio: 300 },
         ],
       },

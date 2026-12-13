@@ -238,7 +238,7 @@ export const cartaData = {
       {
         nombre: "Sándwich Olímpico",
         descripcion:
-          "Jamón cocido, queso, huevo duro, lechuga, tomate y mayonesa.",
+          "Jamón cocido, queso, huevo duro, lechuga, tomate, aceitunas y mayonesa.",
         precio: 410,
       },
 
@@ -391,11 +391,7 @@ export const cartaData = {
           { nombre: "Salmón a la crema de Limón", precio: 860 },
           { nombre: "Lenguado a la Plancha", precio: 660 },
           { nombre: "Lenguado al Roquefort", precio: 790 },
-          {
-            nombre: "Miniatura de Cazón",
-            descripcion: "Milanesa chica de cazón.",
-            precio: 550,
-          },
+          { nombre: "Miniatura de Cazón", precio: 550 },
         ],
       },
 
