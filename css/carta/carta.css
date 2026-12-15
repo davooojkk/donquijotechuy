@@ -239,11 +239,11 @@
   display: grid;
   align-content: center;
   justify-items: end;
-  gap: 0.3rem;
+  gap: 0.6rem;
   color: var(--ink);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   font-variant-numeric: tabular-nums;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.1;
   text-align: right;
   white-space: nowrap;
@@ -252,19 +252,20 @@
 .dish-card__prices > span {
   display: grid;
   justify-items: end;
-  gap: 0.12rem;
-  padding: 0.34rem 0.55rem;
-  border: 1px solid color-mix(in srgb, var(--a6) 44%, transparent);
-  border-radius: 0.55rem;
-  background: color-mix(in srgb, var(--a5) 15%, #fff);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  gap: 0.06rem;
+  font-family: "Playfair Display", serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-shadow: 0 10px 22px rgba(13, 13, 13, 0.18);
 }
 
 .dish-card__prices small {
-  color: color-mix(in srgb, var(--g8) 62%, var(--a6));
-  font-size: 0.54rem;
-  font-weight: 700;
-  letter-spacing: 0.13em;
+  color: var(--g6);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.52rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
   line-height: 1;
   text-transform: uppercase;
 }
