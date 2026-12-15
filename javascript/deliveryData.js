@@ -5,7 +5,7 @@ export const deliveryData = {
     subcategorias: {
       Tradicionales: {
         items: [
-          { nombre: "Muzzarella", medioMetro: 700 },
+          { nombre: "Muzzarella", medioMetro: 650 },
           { nombre: "Muzzarella con Jamón", medioMetro: 700 },
           { nombre: "Muzzarella con Panceta", medioMetro: 700 },
           { nombre: "Muzzarella con Aceitunas", medioMetro: 700 },
@@ -81,11 +81,11 @@ export const deliveryData = {
       },
       "Súper Especiales": {
         items: [
-          { nombre: "Muzzarella con Camarón", medioMetro: 780 },
+          { nombre: "Muzzarella con Camarón", medioMetro: 850 },
           {
             nombre: "Muzzarella Don Quijote",
             descripcion: "Jamón, aceitunas, panceta, huevo frito y morrón rojo.",
-            medioMetro: 780,
+            medioMetro: 850,
           },
         ],
       },
