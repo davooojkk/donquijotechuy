@@ -232,7 +232,7 @@ export const cartaData = {
       { nombre: "Sándwich con Muzzarella", precio: 340 },
       {
         nombre: "Sándwich Napolitano",
-        descripcion: "Jamón, queso y tomate fresco.",
+        descripcion: "Jamón, queso y tomate.",
         precio: 370,
       },
       {
@@ -271,8 +271,11 @@ export const cartaData = {
         descripcion: "Acompañada de papas fritas.",
         precio: 540,
       },
-      // TODO: descripción pendiente (consultar restaurant).
-      { nombre: "Milanesa Americana", precio: 720 },
+      {
+        nombre: "Milanesa Americana",
+        descripcion: "Cheddar, panceta, huevos fritos, a caballo y fritas.",
+        precio: 720,
+      },
 
       {
         nombre: "Entrecot a la Crema de Champiñones",
@@ -292,27 +295,25 @@ export const cartaData = {
 
       {
         nombre: "Entrecot Don Quijote",
-        // TODO: descripción pendiente (consultar restaurant).
-        descripcion: "Para 1 persona.",
+        descripcion: "(Rusa, mixta, panceta, jamón, huevo, muzzarella, fritas)",
         precio: 830,
       },
       {
         nombre: "Entrecot Don Quijote",
-        // TODO: descripción pendiente (consultar restaurant).
-        descripcion: "Para 2 personas.",
+        descripcion: "(Rusa, mixta, panceta, jamón, huevo, muzzarella, fritas)",
         precio: 1600,
       },
 
       {
         nombre: "Chivito al Plato",
         descripcion:
-          "Chivito con carne o pollo, jamón, muzzarella, panceta, huevo, lechuga y tomate.",
+          "Chivito con carne o pollo, rusa, mixta, panceta, jamón, huevo, muzzarella y fritas.",
         precio: 660,
       },
       {
-        nombre: "Chivito al Plato",
+        nombre: "Chivito al Plato para dos personas",
         descripcion:
-          "Chivito con carne o pollo, jamón, muzzarella, panceta, huevo, lechuga y tomate. Para 2 personas.",
+          "Chivito con carne o pollo, rusa, mixta, panceta, jamón, huevo, muzzarella y fritas.",
         precio: 1200,
       },
       {
@@ -339,8 +340,7 @@ export const cartaData = {
 
       {
         nombre: "Hamburguesa 'Don Quijote'",
-        // TODO: descripción pendiente (consultar restaurant).
-        descripcion: "Servida al plato.",
+        descripcion: "Queso, jamón, huevo y fritas.",
         precio: 550,
       },
       {
@@ -351,8 +351,7 @@ export const cartaData = {
       },
       {
         nombre: "Hamburguesa Casera Completa",
-        // TODO: descripción pendiente (consultar restaurant).
-        descripcion: "Al pan, acompañada de papas fritas.",
+        descripcion: "Mayonesa, ketchup, queso, jamón, lechuga, tomate, huevo frito.",
         precio: 550,
       },
 

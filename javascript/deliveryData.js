@@ -122,13 +122,13 @@ export const deliveryData = {
           {
             nombre: "Entrecot para Uno",
             descripcion:
-              "Acompañado de ensaladas rusa y mixta, arroz, jamón, huevo, muzzarella y papas.",
+              "Acompañado de ensaladas rusa y mixta, arroz, huevo, muzzarella y papas.",
             precio: 800,
           },
           {
             nombre: "Entrecot a la Pizza",
             descripcion:
-              "Cubierto con salsa de tomate, jamón cocido y muzzarella gratinada.",
+              "Cubierto con salsa de tomate y muzzarella gratinada.",
             precio: 750,
           },
         ],
@@ -138,7 +138,7 @@ export const deliveryData = {
           {
             nombre: "Entrecot para Dos",
             descripcion:
-              "Acompañado de ensaladas rusa y mixta, arroz, jamón, huevo, muzzarella y papas.",
+              "Acompañado de ensaladas rusa y mixta, arroz, huevo, muzzarella y papas.",
             precio: 1400,
           },
           {
@@ -196,7 +196,7 @@ export const deliveryData = {
       },
       {
         nombre: "Sándwich Napolitano",
-        descripcion: "Jamón, queso y tomate fresco.",
+        descripcion: "Jamón, queso y tomate.",
         precio: 300,
       },
       {
@@ -367,13 +367,13 @@ export const deliveryData = {
           {
             nombre: "Chivito para Uno",
             descripcion:
-              "Ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
+              "Chivito con carne o pollo, rusa, mixta, panceta, jamón, huevo, muzzarella y fritas.",
             precio: 510,
           },
           {
             nombre: "Chivito para Dos",
             descripcion:
-              "Ensaladas rusa y mixta, queso, jamón, panceta, huevo, muzzarella y papas fritas.",
+              "Chivito con carne o pollo, rusa, mixta, panceta, jamón, huevo, muzzarella y fritas.",
             precio: 1020,
           },
         ],
@@ -451,8 +451,11 @@ export const deliveryData = {
         precio: 430,
       },
       { nombre: "Remolacha y Zanahoria", precio: 250 },
-      // TODO: descripción pendiente (consultar restaurant).
-      { nombre: "Ensalada Primavera", precio: 430 },
+      {
+        nombre: "Ensalada Primavera",
+        descripcion: "Lechuga, tomate, pepino, cebolla, morrón, aceitunas, queso, huevo duro, salsa.",
+        precio: 430,
+      },
       { nombre: "Rúcula y Tomate", precio: 260 },
       { nombre: "Palmito, Zanahoria y Remolacha", precio: 310 },
       {
