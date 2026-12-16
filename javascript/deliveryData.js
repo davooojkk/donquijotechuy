@@ -275,7 +275,11 @@ export const deliveryData = {
         items: [
           { nombre: "Sorrentinos", precio: 520 },
           { nombre: "Raviolones", precio: 500 },
-          { nombre: "Espagueti", precio: 300 },
+          {
+            nombre: "Espagueti",
+            descripcion: "Incluye una salsa a elección.",
+            precio: 300,
+          },
         ],
       },
       Salsas: {
@@ -386,12 +390,8 @@ export const deliveryData = {
             descripcion: "Cebolla, morrón y chorizo.",
             precio: 370,
           },
-          {
-            nombre: "Tortilla Don Quijote",
-            descripcion:
-              "Lechuga, crutones de pan, queso parmesano y aderezo César.",
-            precio: 450,
-          },
+          // TODO: descripción pendiente (consultar restaurant).
+          { nombre: "Tortilla Don Quijote", precio: 450 },
         ],
       },
       Otros: {

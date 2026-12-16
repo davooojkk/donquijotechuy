@@ -61,7 +61,12 @@ export const cartaData = {
             medioMetro: 870,
             porcion: 500,
           },
-          { nombre: "Pollo Catupiry", medioMetro: 870, porcion: 500 },
+          {
+            nombre: "Pollo Catupiry",
+            descripcion: "Pollo con crema de queso Catupiry.",
+            medioMetro: 870,
+            porcion: 500,
+          },
           {
             nombre: "Portuguesa",
             descripcion: "Jamón, morrón, cebolla, aceitunas y huevo.",
@@ -168,7 +173,11 @@ export const cartaData = {
       { nombre: "Papas Fritas a la Crema de Champiñones", precio: 360 },
       { nombre: "Papas Cuñas", precio: 330 },
       { nombre: "Papas Fritas a los Cuatro Quesos", precio: 360 },
-      { nombre: "Papas Noisette", precio: 360 },
+      {
+        nombre: "Papas Noisette",
+        descripcion: "Bolitas de papa crocantes.",
+        precio: 360,
+      },
       { nombre: "Nuggets de pollo", precio: 360 },
     ],
   },
