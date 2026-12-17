@@ -1,0 +1,252 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--crema);
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+::selection {
+  background: var(--miel-suave);
+  color: var(--espresso);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+figure,
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: 3px solid var(--terracota);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px rgba(217, 164, 65, 0.32);
+}
+
+section[id] {
+  scroll-margin-top: 8.5rem;
+}
+
+.page-shell {
+  --shell-gutter: 1rem;
+
+  width: min(calc(100% - var(--shell-gutter) - var(--shell-gutter)), 80rem);
+  margin-inline: auto;
+  padding-inline-start: max(
+    0px,
+    calc(env(safe-area-inset-left) - var(--shell-gutter))
+  );
+  padding-inline-end: max(
+    0px,
+    calc(env(safe-area-inset-right) - var(--shell-gutter))
+  );
+}
+
+.container {
+  width: 100%;
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 1000;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.75rem 1.15rem;
+  border-radius: 0.75rem;
+  background: var(--terracota);
+  color: #fffaf2;
+  font-weight: 600;
+  transform: translateY(-180%);
+  transition: transform var(--motion-base) var(--ease-out);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.button {
+  display: inline-flex;
+  min-height: 3.1rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid transparent;
+  border-radius: 0.85rem;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: none;
+  transition:
+    background-color var(--motion-base) var(--ease-standard),
+    border-color var(--motion-base) var(--ease-standard),
+    box-shadow var(--motion-base) var(--ease-standard),
+    color var(--motion-base) var(--ease-standard),
+    transform var(--motion-base) var(--ease-spring);
+}
+
+.button:active {
+  transform: translateY(0) scale(0.975);
+  transition-duration: 90ms;
+}
+
+.button img {
+  flex: 0 0 auto;
+  transition: transform var(--motion-base) var(--ease-spring);
+}
+
+.button--primary {
+  border-color: var(--terracota);
+  background: var(--terracota);
+  color: #fffaf2;
+  box-shadow: 0 14px 24px -16px rgba(154, 69, 43, 0.85);
+}
+
+.button--primary img {
+  filter: brightness(0) invert(1);
+  opacity: 0.95;
+}
+
+.button--secondary {
+  border-color: var(--linea);
+  background: var(--crema-clara);
+  color: var(--espresso);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(1.1rem) scale(0.99);
+  transition:
+    opacity var(--motion-enter) var(--ease-out),
+    transform var(--motion-enter) var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(1.35rem) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes status-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 3px rgba(111, 119, 82, 0.16);
+  }
+
+  50% {
+    box-shadow: 0 0 0 6px rgba(111, 119, 82, 0.04);
+  }
+}
+
+@media (hover: hover) {
+  .button:hover {
+    box-shadow: 0 18px 28px -16px rgba(154, 69, 43, 0.7);
+    transform: translateY(-2px);
+  }
+
+  .button:hover img {
+    transform: translateX(2px);
+  }
+
+  .button--primary:hover {
+    border-color: var(--terracota-honda);
+    background: var(--terracota-honda);
+  }
+
+  .button--secondary:hover {
+    border-color: var(--arena-honda);
+    background: var(--arena);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

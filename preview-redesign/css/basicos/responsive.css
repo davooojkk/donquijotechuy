@@ -1,0 +1,429 @@
+/*
+ * Breakpoints del proyecto (mobile-first)
+ * ---------------------------------------
+ * Compactos / iPhone mini: hasta 23rem (368px)
+ * iPhone y móviles normales: 23.0625rem–33.6875rem (369px–539px)
+ * Duo cerrado / plegables estrechos: desde 33.75rem (540px)
+ * Duo abierto / móviles anchos: desde 37.5rem (600px)
+ * Tablets: desde 48rem (768px)
+ * Desktops: desde 64rem (1024px)
+ * Pantallas grandes: desde 90rem (1440px)
+ * Pantallas extra grandes: desde 120rem (1920px)
+ *
+ * Los estilos sin media query son la base para iPhone y móviles normales.
+ * Cada breakpoint inferior continúa aplicándose en los tamaños superiores,
+ * salvo cuando una regla posterior la redefine expresamente.
+ */
+
+/* iPhone mini y móviles compactos: hasta 368px */
+@media (max-width: 23rem) {
+  .page-shell {
+    --shell-gutter: 0.8rem;
+  }
+
+  .temporada h1 {
+    font-size: clamp(2.25rem, 11.5vw, 2.6rem);
+  }
+
+  .temporada .open-status {
+    padding-inline: 0.7rem;
+    font-size: 0.72rem;
+  }
+
+  .brand__logo {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .brand__name {
+    font-size: 1.08rem;
+  }
+
+  .dish-card {
+    gap: 0.5rem 0.65rem;
+    padding: 1rem 1.05rem;
+  }
+
+  .dish-card__description {
+    font-size: 0.86rem;
+  }
+
+  .dish-card__prices {
+    gap: 0.35rem;
+  }
+
+  .dish-card__prices > span {
+    font-size: 1.05rem;
+  }
+
+  .dish-card__prices small {
+    font-size: 0.64rem;
+  }
+}
+
+/*
+ * iPhone y móviles normales: 369px–539px
+ * La composición mobile-first de los archivos base no necesita overrides.
+ */
+
+/* Duo cerrado y plegables estrechos: desde 540px */
+@media (min-width: 33.75rem) {
+  .payment-method-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Duo abierto y móviles anchos: desde 600px */
+@media (min-width: 37.5rem) {
+  .page-shell {
+    --shell-gutter: 1.5rem;
+  }
+
+  .header-contact {
+    width: auto;
+    gap: 0.45rem;
+    padding-inline: 0.95rem;
+  }
+
+  .header-contact span {
+    display: inline;
+  }
+
+  .category-bar__inner {
+    scroll-padding-inline: 1.5rem;
+  }
+
+  .dish-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablets: desde 768px */
+@media (min-width: 48rem) {
+  .temporada {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    min-height: 30rem;
+  }
+
+  .temporada__contenido {
+    justify-content: center;
+    padding: clamp(1.75rem, 3.5vw, 2.25rem);
+    padding-right: 1rem;
+  }
+
+  .temporada h1 {
+    max-width: 9.5ch;
+    font-size: clamp(2.9rem, 4.2vw, 3.4rem);
+  }
+
+  .temporada__escena {
+    height: auto;
+    min-height: 30rem;
+    margin-top: 0;
+  }
+
+  .hero[data-hero-theme="navidad"] .temporada__foto--principal {
+    top: 1.25rem;
+    right: 0.75rem;
+    width: 78%;
+  }
+
+  .hero[data-hero-theme="navidad"] .temporada__foto--secundaria {
+    bottom: 1.5rem;
+    left: 0;
+    width: 50%;
+  }
+
+  .temporada__cutout {
+    right: 0;
+    height: 68%;
+  }
+
+  .hours-section {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: center;
+    gap: clamp(2rem, 6vw, 4rem);
+  }
+
+  .hours-list .button {
+    justify-self: start;
+  }
+
+  .payment-section__inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: clamp(1rem, 2.5vw, 1.5rem);
+  }
+
+  .payment-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .payment-method-list,
+  .currency-list {
+    margin-top: auto;
+    padding-top: clamp(1.75rem, 4vw, 2.5rem);
+  }
+
+  .payment-method-list {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer__inner {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 2rem;
+    padding-block: 2.5rem;
+  }
+
+  .site-footer__links {
+    justify-content: end;
+  }
+}
+
+/* Desktops y notebooks: desde 1024px */
+@media (min-width: 64rem) {
+  section[id] {
+    scroll-margin-top: 10rem;
+  }
+
+  body.menu-open {
+    overflow: visible;
+  }
+
+  .site-header__inner {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    min-height: 4.75rem;
+    padding-block: 0.6rem;
+    column-gap: clamp(1.25rem, 3vw, 2.5rem);
+  }
+
+  .brand__logo {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .brand__name {
+    font-size: 1.3rem;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .site-nav,
+  .site-nav.is-open {
+    display: flex;
+    grid-column: 2;
+    grid-row: 1;
+    justify-content: center;
+    gap: clamp(0.35rem, 2vw, 1.25rem);
+    max-height: none;
+    margin-top: 0;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    opacity: 1;
+    pointer-events: auto;
+    transform: none;
+    visibility: visible;
+    transition: none;
+  }
+
+  .site-nav a {
+    min-height: 2.75rem;
+    padding-inline: 0.85rem;
+    background: transparent;
+    font-size: 0.82rem;
+  }
+
+  .site-nav a[aria-current="page"],
+  .site-nav a[aria-current="page"]:hover {
+    background: transparent;
+    color: var(--terracota-texto);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.45rem;
+  }
+
+  .header-contact {
+    grid-column: 3;
+  }
+
+  .category-bar {
+    top: 4.75rem;
+  }
+
+  .category-bar__inner {
+    padding-block: 0.78rem;
+  }
+
+  .menu-hero__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: end;
+    gap: 1.5rem 3rem;
+    padding: clamp(2.75rem, 5vw, 4rem) clamp(2rem, 4vw, 3.5rem);
+  }
+
+  .menu-hero h2 {
+    max-width: none;
+  }
+
+  .menu-hero__inner > p:last-child {
+    max-width: 30rem;
+    justify-self: end;
+    margin-top: 0;
+  }
+
+  .menu-layout {
+    grid-template-columns: 16rem minmax(0, 1fr);
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+    padding-block: clamp(2.5rem, 4vw, 4rem) clamp(3.5rem, 5vw, 5rem);
+  }
+
+  .menu-summary {
+    position: sticky;
+    grid-column: 1;
+    grid-row: 1;
+    top: 9.85rem;
+  }
+
+  .carta {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .temporada {
+    min-height: 35rem;
+  }
+
+  .temporada__contenido {
+    padding: clamp(2.25rem, 3.4vw, 3.25rem);
+    padding-right: clamp(1rem, 1.6vw, 1.5rem);
+  }
+
+  .temporada h1 {
+    font-size: clamp(3.3rem, 4.6vw, 4.35rem);
+  }
+
+  .temporada__escena {
+    min-height: 35rem;
+  }
+
+  .hero[data-hero-theme="navidad"] .temporada__foto--principal {
+    top: 2.5rem;
+    right: 1.5rem;
+    width: 68%;
+  }
+
+  .hero[data-hero-theme="navidad"] .temporada__foto--secundaria {
+    bottom: 2.5rem;
+    left: 0;
+    width: 47%;
+  }
+
+  .temporada__cutout {
+    right: 0.25rem;
+    height: 76%;
+  }
+
+  .hero[data-hero-theme]:not([data-hero-theme="navidad"]) .temporada__foto--principal {
+    top: 2rem;
+    right: 1.5rem;
+  }
+
+  .hero[data-hero-theme]:not([data-hero-theme="navidad"]) .temporada__foto--secundaria {
+    bottom: 2rem;
+    left: 1.5rem;
+  }
+
+  .hours-section {
+    padding: clamp(2rem, 3.5vw, 3rem);
+  }
+
+  .payment-card {
+    padding: clamp(2rem, 3vw, 3rem);
+  }
+
+  .payment-method-list,
+  .currency-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Pantallas grandes: desde 1440px */
+@media (min-width: 90rem) {
+  .page-shell {
+    --shell-gutter: 3rem;
+
+    width: min(calc(100% - var(--shell-gutter) - var(--shell-gutter)), 96rem);
+  }
+
+  .temporada {
+    min-height: 39rem;
+  }
+
+  .temporada__escena {
+    min-height: 39rem;
+  }
+
+  .temporada h1 {
+    font-size: clamp(4rem, 4.8vw, 4.9rem);
+  }
+
+  .hero[data-hero-theme="navidad"] .temporada__foto--principal {
+    width: 70%;
+  }
+
+  .menu-layout {
+    grid-template-columns: 17rem minmax(0, 1fr);
+    gap: 5rem;
+  }
+
+  .menu-summary {
+    top: 10.1rem;
+  }
+
+  .dish-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+
+  .dish-card {
+    padding: 1.2rem 1.35rem;
+  }
+}
+
+/* Pantallas extra grandes: desde 1920px */
+@media (min-width: 120rem) {
+  html {
+    font-size: 112.5%;
+  }
+
+  .page-shell {
+    --shell-gutter: 5rem;
+
+    width: min(calc(100% - var(--shell-gutter) - var(--shell-gutter)), 108rem);
+  }
+
+  .temporada {
+    min-height: 42rem;
+  }
+
+  .temporada__escena {
+    min-height: 42rem;
+  }
+
+  .menu-layout {
+    grid-template-columns: 19rem minmax(0, 1fr);
+    gap: 5.5rem;
+  }
+
+  .dish-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
