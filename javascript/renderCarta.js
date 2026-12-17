@@ -132,6 +132,60 @@ export function renderCarta(data, options = {}) {
     });
   }
 
+  function animateCategoryIn() {
+    if (reducedMotionQuery.matches || typeof menuContainer.animate !== "function") {
+      return;
+    }
+
+    const easing = "cubic-bezier(0.22, 1, 0.36, 1)";
+    const intro = menuContainer.querySelector(".category-intro");
+    const subheadings = menuContainer.querySelectorAll(".subcategory h3");
+    const cards = menuContainer.querySelectorAll(".dish-card");
+
+    menuContainer.animate(
+      [
+        { opacity: 0.35, transform: "translateY(0.65rem) scale(0.992)" },
+        { opacity: 1, transform: "translateY(0) scale(1)" },
+      ],
+      { duration: 440, easing },
+    );
+
+    if (intro) {
+      intro.animate(
+        [
+          { opacity: 0, transform: "translateY(0.7rem)" },
+          { opacity: 1, transform: "translateY(0)" },
+        ],
+        { duration: 460, easing, fill: "backwards" },
+      );
+    }
+
+    subheadings.forEach((heading, index) => {
+      heading.animate(
+        [
+          { opacity: 0, transform: "translateY(0.55rem)" },
+          { opacity: 1, transform: "translateY(0)" },
+        ],
+        { duration: 420, delay: 70 + index * 70, easing, fill: "backwards" },
+      );
+    });
+
+    cards.forEach((card, index) => {
+      card.animate(
+        [
+          { opacity: 0, transform: "translateY(0.85rem) scale(0.985)" },
+          { opacity: 1, transform: "translateY(0) scale(1)" },
+        ],
+        {
+          duration: 460,
+          delay: 110 + Math.min(index, 8) * 30,
+          easing,
+          fill: "backwards",
+        },
+      );
+    });
+  }
+
   function renderSelectedCategory() {
     const selected = categoryBySlug.get(selectedSlug);
     if (!selected) return;
@@ -181,16 +235,7 @@ export function renderCarta(data, options = {}) {
     });
 
     centerActiveButton(buttons.get(selectedSlug));
-
-    if (!reducedMotionQuery.matches && typeof menuContainer.animate === "function") {
-      menuContainer.animate(
-        [
-          { opacity: 0.35, transform: "translateY(0.5rem)" },
-          { opacity: 1, transform: "translateY(0)" },
-        ],
-        { duration: 220, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },
-      );
-    }
+    animateCategoryIn();
   }
 
   categories.forEach(([name]) => {

@@ -1,34 +1,61 @@
 :root {
-  --a1: #ffd35b;
-  --a2: #ffce47;
-  --a3: #ffc933;
-  --a4: #ffc31f;
-  --a5: #ffbe0a;
-  --a6: #edae00;
+  /* Paleta cálida: papel, espresso, terracota, miel y oliva */
+  --crema: #f8f2e8;
+  --crema-clara: #fffaf2;
+  --arena: #efe3d2;
+  --arena-honda: #e6d5bf;
+  --linea: #e2d2be;
 
-  --g1: #f1f1f1;
-  --g2: #d9d9d9;
-  --g3: #bfbfbf;
-  --g4: #a6a6a6;
-  --g5: #8c8c8c;
-  --g6: #737373;
-  --g7: #595959;
-  --g8: #404040;
-  --g9: #262626;
-  --g10: #1a1a1a;
-  --g11: #0d0d0d;
+  --espresso: #2d211a;
+  --cafe: #6a574a;
+  --cafe-suave: #745f50;
 
-  --paper: var(--g1);
-  --surface: var(--g2);
-  --ink: var(--g11);
-  --muted: var(--g7);
-  --line: var(--g5);
-  --focus: var(--a5);
+  --terracota: #b55236;
+  --terracota-honda: #9a452b;
+  --terracota-texto: #a3472c;
 
+  --miel: #d9a441;
+  --miel-suave: #f4e3c0;
+
+  --oliva: #6f7752;
+  --oliva-honda: #56603f;
+  --oliva-suave: #e9ecdd;
+
+  /* Alias históricos para componentes existentes */
+  --a1: #f6e3c2;
+  --a2: #efcf97;
+  --a3: #e5b96a;
+  --a4: #dfab4e;
+  --a5: var(--miel);
+  --a6: var(--terracota);
+
+  --g1: var(--crema);
+  --g2: var(--arena);
+  --g3: #d8c7b2;
+  --g4: #b7a491;
+  --g5: #9c8978;
+  --g6: #857263;
+  --g7: var(--cafe);
+  --g8: #4a3a30;
+  --g9: #3a2c23;
+  --g10: #33261f;
+  --g11: var(--espresso);
+
+  --paper: var(--crema);
+  --surface: var(--crema-clara);
+  --ink: var(--espresso);
+  --muted: var(--cafe);
+  --line: var(--linea);
+  --focus: var(--terracota);
+
+  /* Movimiento */
   --motion-fast: 160ms;
-  --motion-base: 220ms;
-  --motion-enter: 480ms;
-  --motion-hero: 620ms;
-  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-base: 280ms;
+  --motion-enter: 650ms;
+  --motion-hero: 850ms;
+  --ease-standard: cubic-bezier(0.25, 0.6, 0.3, 1);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.3, 0.64, 1);
+
+  color-scheme: light;
 }

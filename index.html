@@ -12,7 +12,7 @@
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://donquijotechuy.com/" />
-    <meta name="theme-color" content="#0d0d0d" />
+    <meta name="theme-color" content="#f8f2e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -135,62 +135,93 @@
       </div>
     </header>
 
-    <section class="hero page-shell" id="inicio">
-      <div class="hero__copy">
-        <p class="eyebrow">Chuy, Rocha, Uruguay</p>
-        <h1>Tradición que se sirve <em>caliente.</em></h1>
-        <p class="hero__lead">
-          Parrilla, pizzería y cocina casera en un espacio pensado para compartir.
-          Elegí cómo disfrutar Don Quijote y encontrá toda la carta en pocos pasos.
-        </p>
-        <div class="hero__actions">
-          <a class="button button--primary" href="#contenido">
-            Ver carta <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-        <p class="open-status">
-          <span aria-hidden="true"></span>Abierto hoy · Local 09:00–00:00 h
-        </p>
-      </div>
+    <section
+      class="hero page-shell"
+      id="inicio"
+      data-hero-theme="navidad"
+      aria-labelledby="hero-title"
+    >
+      <div class="temporada">
+        <img
+          class="temporada__fondo"
+          data-hero="fondo"
+          src="./img/src/hero/navidad-bokeh.jpg"
+          width="900"
+          height="1350"
+          alt=""
+          aria-hidden="true"
+          decoding="async"
+        />
 
-      <div class="hero-gallery" aria-label="Nuestra cocina">
-        <figure class="hero-gallery__main">
+        <div class="temporada__contenido">
+          <p class="temporada__etiqueta" data-hero="etiqueta">
+            Navidad en Don Quijote
+          </p>
+          <h1 id="hero-title" data-hero="titulo">
+            Esta Navidad, la mesa <em>se comparte.</em>
+          </h1>
+          <p class="hero__lead" data-hero="lead">
+            Parrilla, pizzería y cocina casera para compartir en Chuy. Elegí tus
+            platos favoritos y encontrá toda la carta en pocos pasos.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#contenido"> Ver carta </a>
+            <a
+              class="button button--secondary"
+              href="https://maps.app.goo.gl/8VuwacE47hJgdb7s6"
+            >
+              Cómo llegar
+              <img src="./img/icons/direccion.svg" width="18" height="18" alt="" />
+            </a>
+          </div>
+          <p class="open-status" data-horario="local">
+            <span aria-hidden="true"></span>
+            <span class="open-status__texto">Local 09:00–00:00 h</span>
+          </p>
+        </div>
+
+        <div
+          class="temporada__escena"
+          data-hero="escena"
+          aria-label="Especial de Navidad"
+        >
+          <figure class="temporada__foto temporada__foto--principal">
+            <img
+              data-hero="principal"
+              src="./img/src/hero/navidad-cafe.jpg"
+              width="900"
+              height="634"
+              fetchpriority="high"
+              alt="Café con latte art navideño, manzanas rojas y piñas de pino sobre una mesa de madera"
+            />
+          </figure>
+          <figure class="temporada__foto temporada__foto--secundaria">
+            <img
+              data-hero="secundaria"
+              src="./img/src/hero/navidad-dulces.jpg"
+              width="900"
+              height="584"
+              decoding="async"
+              alt="Torta de chocolate con una esfera navideña roja junto al árbol de Navidad"
+            />
+          </figure>
           <img
-            src="./img/src/hero/hero-pizzeria-hd.jpg"
-            width="1014"
-            height="1551"
-            fetchpriority="high"
-            alt="Pizza rectangular de Don Quijote"
-          />
-          <figcaption>Pizzería</figcaption>
-        </figure>
-        <figure>
-          <img
-            src="./img/src/hero/hero-parrilla-hd.jpg"
-            width="1024"
-            height="1536"
+            class="temporada__cutout"
+            data-hero="cutout"
+            src="./img/src/hero/navidad-santa.png"
+            width="600"
+            height="1095"
             decoding="async"
-            alt="Plato de parrilla de Don Quijote"
+            alt=""
+            aria-hidden="true"
           />
-          <figcaption>Parrilla</figcaption>
-        </figure>
-        <figure>
-          <img
-            src="./img/src/hero/hero-cafeteria-hd.jpg"
-            width="1024"
-            height="1536"
-            decoding="async"
-            alt="Café, jugos y sándwiches de Don Quijote"
-          />
-          <figcaption>Cafetería</figcaption>
-        </figure>
+        </div>
       </div>
     </section>
 
     <main id="contenido">
       <section class="menu-hero">
         <div class="menu-hero__inner page-shell">
-          <p class="eyebrow">En el restaurante</p>
           <h2>Carta presencial</h2>
           <p>
             Explorá todos nuestros platos por categorías y encontrá rápidamente lo
@@ -204,15 +235,6 @@
       </section>
 
       <div class="menu-layout page-shell">
-        <aside class="menu-summary menu-summary--static">
-          <p class="eyebrow">Carta completa</p>
-          <h2>Elegí con calma</h2>
-          <p>
-            Todos los platos del local, con precios claros y categorías siempre a
-            mano. Si necesitás ayuda, consultá a nuestro personal.
-          </p>
-        </aside>
-
         <section class="carta" id="carta" aria-live="polite" aria-busy="true">
           <noscript>
             <p class="menu-error">
@@ -220,23 +242,28 @@
             </p>
           </noscript>
         </section>
+
+        <aside class="menu-summary menu-summary--static">
+          <h2>Elegí con calma</h2>
+          <p>
+            Todos los platos del local, con precios claros y categorías siempre a
+            mano. Si necesitás ayuda, consultá a nuestro personal.
+          </p>
+        </aside>
       </div>
     </main>
 
     <section class="hours-section page-shell" id="horarios">
       <div class="hours-section__copy">
-        <p class="eyebrow">Todos los días</p>
         <h2>Siempre hay un buen momento para volver.</h2>
         <p>Consultá nuestros horarios y encontranos fácilmente en Chuy, Rocha.</p>
       </div>
       <div class="hours-list">
         <div class="hours-row">
-          <img src="./img/icons/cubiertos.svg" width="24" height="24" alt="" />
           <strong>Local</strong>
           <span>09:00–00:00 h</span>
         </div>
         <div class="hours-row">
-          <img src="./img/icons/moto.svg" width="24" height="24" alt="" />
           <strong>Delivery</strong>
           <span>19:00–00:00 h</span>
         </div>
@@ -244,7 +271,8 @@
           class="button button--primary"
           href="https://maps.app.goo.gl/8VuwacE47hJgdb7s6"
         >
-          Cómo llegar <span aria-hidden="true">↗</span>
+          Cómo llegar
+          <img src="./img/icons/direccion.svg" width="18" height="18" alt="" />
         </a>
       </div>
     </section>
@@ -252,7 +280,6 @@
     <section class="payment-section" aria-labelledby="payment-heading">
       <div class="payment-section__inner page-shell">
         <article class="payment-card payment-card--methods">
-          <p class="payment-card__label">Medios de pago</p>
           <h2 id="payment-heading">Pagá como te quede más cómodo.</h2>
           <p class="payment-card__description">
             Aceptamos efectivo en distintas monedas y tarjetas nacionales o
@@ -286,7 +313,6 @@
         </article>
 
         <article class="payment-card payment-card--currencies">
-          <p class="payment-card__label">Monedas extranjeras</p>
           <h3>También podés pagar en tu moneda.</h3>
           <p class="payment-card__description">
             En Don Quijote aceptamos las siguientes monedas extranjeras.
@@ -488,6 +514,7 @@
       </div>
     </footer>
 
+    <script src="./javascript/heroTemporada.js" defer></script>
     <script src="./javascript/site.js" defer></script>
     <script type="module" src="./javascript/script1.js"></script>
   </body>
