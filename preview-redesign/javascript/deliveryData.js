@@ -42,7 +42,6 @@ export const deliveryData = {
       },
       Especiales: {
         items: [
-          // TODO: descripción pendiente (consultar restaurant: cuáles son los 4 quesos).
           { nombre: "Muzzarella 4 Quesos", medioMetro: 780 },
           { nombre: "Muzzarella con Roquefort", medioMetro: 780 },
           {
@@ -206,7 +205,6 @@ export const deliveryData = {
         precio: 380,
       },
       { nombre: "Sándwich con Muzzarella", precio: 270 },
-      // TODO: descripción pendiente (consultar restaurant).
       { nombre: "Sándwich Don Quijote", precio: 370 },
     ],
   },
@@ -286,7 +284,6 @@ export const deliveryData = {
             nombre: "Caruso",
             descripcion: "Salsa cremosa con jamón y champiñones.",
           },
-          // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Fileto" },
           {
             nombre: "Rosa",
@@ -304,13 +301,13 @@ export const deliveryData = {
           { nombre: "Hamburguesa al Pan", precio: 360 },
           {
             nombre: "Hamburguesa Completa",
-            descripcion: "Hamburguesa con lechuga, tomate, jamón cocido, queso y huevo.",
+            descripcion: "Lechuga, tomate, jamón cocido, queso y huevo.",
             precio: 390,
           },
           {
             nombre: "Hamburguesa Completa",
             descripcion:
-              "Hamburguesa con lechuga, tomate, jamón cocido, queso y huevo. Acompañada de papas fritas.",
+              "Lechuga, tomate, jamón cocido, queso y huevo.",
             precio: 460,
           },
           {
@@ -340,13 +337,13 @@ export const deliveryData = {
           { nombre: "Milanesa al Pan", precio: 410 },
           {
             nombre: "Milanesa al Pan Completa",
-            descripcion: "Milanesa al pan con jamón, queso, lechuga y tomate.",
+            descripcion: "Jamón, queso, lechuga y tomate.",
             precio: 430,
           },
           {
             nombre: "Milanesa al Pan Completa",
             descripcion:
-              "Milanesa al pan con jamón, queso, lechuga y tomate. Acompañada de papas fritas.",
+              "Jamón, queso, lechuga y tomate.",
             precio: 480,
           },
         ],
@@ -426,7 +423,6 @@ export const deliveryData = {
       },
       { nombre: "Fritas Cuatro Quesos", precio: 270 },
       { nombre: "Fritas Cheddar", precio: 270 },
-      // TODO: descripción pendiente (consultar restaurant).
       { nombre: "Fritas Don Quijote", precio: 380 },
       {
         nombre: "Papas Noisette",
@@ -442,7 +438,7 @@ export const deliveryData = {
       {
         nombre: "Don Quijote",
         descripcion:
-          "Combinado de lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevo, cebolla y pepino.",
+          "Lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevo, cebolla y pepino.",
         precio: 380,
       },
       {
@@ -496,7 +492,6 @@ export const deliveryData = {
         descripcion: "Flan con dulce de leche.",
         precio: 200,
       },
-      // TODO: confirmar si el nombre correcto es "Ramona" o "Romana".
       {
         nombre: "Torta Ramona",
         descripcion: "Torta helada.",

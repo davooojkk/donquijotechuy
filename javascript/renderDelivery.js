@@ -3,11 +3,12 @@ import { renderCarta } from "./renderCarta.js";
 
 export function renderDelivery() {
   renderCarta(deliveryData, {
-    showPortion: false,
+    showPortion: true,
     friendlyNames: {
       MARISCOS: "Mariscos y Pescados",
       SANDWICH: "Sándwiches",
       BAURU: "Baurú",
+      HELADOS: "Helados Crufi",
     },
   });
 }

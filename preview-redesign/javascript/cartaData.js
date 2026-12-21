@@ -52,7 +52,6 @@ export const cartaData = {
             medioMetro: 910,
             porcion: 540,
           },
-          // TODO: descripción pendiente (consultar restaurant: cuáles son los 4 quesos).
           { nombre: "Muzzarella Cuatro Quesos", medioMetro: 870, porcion: 500 },
           { nombre: "Muzzarella Roquefort", medioMetro: 870, porcion: 500 },
           {
@@ -134,7 +133,6 @@ export const cartaData = {
           { nombre: "Boniato Glaseado", precio: 280 },
           { nombre: "Morrón al Ajillo", precio: 280 },
           { nombre: "Morrón con muzzarella", precio: 320 },
-          // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Morrón relleno", precio: 480 },
           { nombre: "Queso Parrillero al Orégano", precio: 360 },
         ],
@@ -208,7 +206,6 @@ export const cartaData = {
             nombre: "Caruso",
             descripcion: "Salsa cremosa con jamón y champiñones.",
           },
-          // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Salsa Fileto" },
         ],
       },
@@ -345,7 +342,6 @@ export const cartaData = {
       },
       {
         nombre: "Hamburguesa al Plato",
-        // TODO: descripción pendiente (consultar restaurant).
         descripcion: "Acompañada de papas fritas.",
         precio: 420,
       },
@@ -426,7 +422,7 @@ export const cartaData = {
         nombre: "'Don Quijote'",
         precio: 490,
         descripcion:
-          "Combinado de lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevo, cebolla y pepino.",
+          "Lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevo, cebolla y pepino.",
       },
       {
         nombre: "Mixta",
@@ -454,7 +450,6 @@ export const cartaData = {
         descripcion: "Lechuga, crutones de pan, queso parmesano y aderezo César.",
         precio: 520,
       },
-      // TODO: descripción pendiente (consultar restaurant).
       { nombre: "Primavera", precio: 520 },
       { nombre: "Vegetales Salteados", precio: 350 },
       {
@@ -502,7 +497,6 @@ export const cartaData = {
             precio: 250,
           },
           { nombre: "Torta 3x3", descripcion: "Torta helada.", precio: 250 },
-          // TODO: confirmar si el nombre correcto es "Ramona" o "Romana".
           { nombre: "Torta Romana", descripcion: "Torta helada.", precio: 250 },
         ],
       },
@@ -553,7 +547,6 @@ export const cartaData = {
             descripcion: "Botellas chicas, vinos tintos.",
             precio: 440,
           },
-          // TODO: descripción pendiente (consultar restaurant).
           { nombre: "Medio y Medio Roldos", precio: 560 },
         ],
       },

@@ -5,87 +5,97 @@ export const deliveryData = {
     subcategorias: {
       Tradicionales: {
         items: [
-          { nombre: "Muzzarella", medioMetro: 650 },
-          { nombre: "Muzzarella con Jamón", medioMetro: 700 },
-          { nombre: "Muzzarella con Panceta", medioMetro: 700 },
-          { nombre: "Muzzarella con Aceitunas", medioMetro: 700 },
-          { nombre: "Muzzarella con Palmitos", medioMetro: 700 },
-          { nombre: "Muzzarella con Morrón", medioMetro: 700 },
-          { nombre: "Muzzarella con Cebolla", medioMetro: 700 },
-          { nombre: "Muzzarella con Ajo", medioMetro: 700 },
-          { nombre: "Muzzarella con Calabresa", medioMetro: 700 },
-          { nombre: "Muzzarella con Longaniza", medioMetro: 700 },
-          { nombre: "Muzzarella con Atún", medioMetro: 700 },
-          { nombre: "Muzzarella con Sardina", medioMetro: 700 },
-          { nombre: "Muzzarella a la Provenzal", medioMetro: 700 },
+          { nombre: "Muzzarella", medioMetro: 600, porcion: 320 },
+          { nombre: "Muzzarella con Jamón", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Panceta", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Aceitunas", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Palmitos", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Morrón", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Cebolla", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Ajo", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Calabresa", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Longaniza", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Atún", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella con Sardina", medioMetro: 700, porcion: 380 },
+          { nombre: "Muzzarella a la Provenzal", medioMetro: 700, porcion: 380 },
           {
             nombre: "Del Monte",
             descripcion: "Palmitos y aceitunas.",
             medioMetro: 700,
+            porcion: 380,
           },
           {
             nombre: "Primavera",
             descripcion: "Choclo y jamón.",
             medioMetro: 700,
+            porcion: 380,
           },
           {
             nombre: "Marea",
             descripcion: "Atún y cebolla.",
             medioMetro: 700,
+            porcion: 380,
           },
           {
             nombre: "Napolitana",
             descripcion: "Jamón y tomate.",
             medioMetro: 700,
+            porcion: 380,
           },
         ],
       },
       Especiales: {
         items: [
-          // TODO: descripción pendiente (consultar restaurant: cuáles son los 4 quesos).
-          { nombre: "Muzzarella 4 Quesos", medioMetro: 780 },
-          { nombre: "Muzzarella con Roquefort", medioMetro: 780 },
+          { nombre: "Muzzarella 4 Quesos", medioMetro: 780, porcion: 400 },
+          { nombre: "Muzzarella con Roquefort", medioMetro: 780, porcion: 400 },
           {
             nombre: "Norteña",
             descripcion: "Panceta, jamón y huevo cocido.",
             medioMetro: 780,
+            porcion: 400,
           },
           {
             nombre: "Pollo Catupiry",
-            descripcion: "Pollo con crema de queso Catupiry.",
+            descripcion: "Pollo con queso Catupiry.",
             medioMetro: 780,
+            porcion: 400,
           },
           {
             nombre: "Portuguesa",
             descripcion: "Jamón, morrón, cebolla, aceitunas y huevo.",
             medioMetro: 780,
+            porcion: 400,
           },
-          { nombre: "Rúcula y Tomate", medioMetro: 780 },
+          { nombre: "Rúcula y Tomate", medioMetro: 780, porcion: 400 },
           {
             nombre: "Gauchita",
             descripcion: "Panceta y queso Catupiry.",
             medioMetro: 780,
+            porcion: 400,
           },
           {
             nombre: "Vegetariana",
             descripcion: "Rúcula, tomate, palmito y morrón.",
             medioMetro: 780,
+            porcion: 400,
           },
-          { nombre: "Muzzarella con Champiñones", medioMetro: 780 },
+          { nombre: "Muzzarella con Champiñones", medioMetro: 780, porcion: 400 },
           {
             nombre: "Granjera",
             descripcion: "Panceta, cebolla y huevo cocido.",
             medioMetro: 780,
+            porcion: 400,
           },
         ],
       },
       "Súper Especiales": {
         items: [
-          { nombre: "Muzzarella con Camarón", medioMetro: 850 },
+          { nombre: "Muzzarella con Camarón", medioMetro: 850, porcion: 450 },
           {
             nombre: "Muzzarella Don Quijote",
             descripcion: "Jamón, aceitunas, panceta, huevo frito y morrón rojo.",
             medioMetro: 850,
+            porcion: 450,
           },
         ],
       },
@@ -99,36 +109,33 @@ export const deliveryData = {
         items: [
           {
             nombre: "Asado",
-            descripcion: "Acompañado de guarnición.",
             precio: 600,
           },
           {
             nombre: "Entrecot",
-            descripcion: "Acompañado de guarnición.",
             precio: 700,
           },
           {
             nombre: "Entrecot con 'Champi'",
-            descripcion: "Bañado en crema de champiñones.",
+            descripcion: "A la crema con champiñones.",
             precio: 750,
           },
           { nombre: "Entrecot con Pimienta", precio: 650 },
           { nombre: "Entrecot con Mostaza", precio: 650 },
           {
             nombre: "Muslo",
-            descripcion: "Acompañado de guarnición.",
             precio: 450,
           },
           {
             nombre: "Entrecot para Uno",
             descripcion:
-              "Acompañado de ensaladas rusa y mixta, arroz, huevo, muzzarella y papas.",
+              "Arroz, fritas, rusa y mixta, huevo y muzzarella.",
             precio: 800,
           },
           {
             nombre: "Entrecot a la Pizza",
             descripcion:
-              "Cubierto con salsa de tomate y muzzarella gratinada.",
+              "Salsa de tomate y muzzarella gratinada.",
             precio: 750,
           },
         ],
@@ -138,19 +145,19 @@ export const deliveryData = {
           {
             nombre: "Entrecot para Dos",
             descripcion:
-              "Acompañado de ensaladas rusa y mixta, arroz, huevo, muzzarella y papas.",
+              "Arroz, fritas, rusa y mixta, huevo y muzzarella.",
             precio: 1400,
           },
           {
             nombre: "Brasero para Dos",
             descripcion:
-              "Parrillada con asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla.",
+              "Asado, entrecot, chorizo, salchicha, morcilla, chinchulín, riñón, papa, cebolla, boniato y morrón al ajillo.",
             precio: 2050,
           },
           {
             nombre: "Brasero para Cuatro",
             descripcion:
-              "Parrillada con asado, entrecot, chorizo, salchicha, morrón al ajillo, chinchulín, riñón, papa, cebolla y morcilla.",
+              "Asado, entrecot, chorizo, salchicha, morcilla, chinchulín, riñón, papa, cebolla, boniato y morrón al ajillo.",
             precio: 2900,
           },
         ],
@@ -166,17 +173,15 @@ export const deliveryData = {
       { nombre: "Milanesa de Pescado", precio: 510 },
       {
         nombre: "Lenguado a la Plancha",
-        descripcion: "Acompañado de guarnición.",
         precio: 650,
       },
       {
         nombre: "Salmón a la Plancha",
-        descripcion: "Preparado con manteca y alcaparras o al limón.",
+        descripcion: "Manteca y alcaparras o al limón.",
         precio: 850,
       },
       {
         nombre: "Cazón a la Plancha",
-        descripcion: "Acompañado de guarnición.",
         precio: 600,
       },
     ],
@@ -191,12 +196,12 @@ export const deliveryData = {
       },
       {
         nombre: "Sándwich Caliente",
-        descripcion: "Jamón y queso, tostado a la plancha.",
+        descripcion: "Jamón y queso.",
         precio: 220,
       },
       {
         nombre: "Sándwich Napolitano",
-        descripcion: "Jamón, queso y tomate.",
+        descripcion: "Jamón, queso, muzzarella y tomate gratinado.",
         precio: 300,
       },
       {
@@ -206,8 +211,11 @@ export const deliveryData = {
         precio: 380,
       },
       { nombre: "Sándwich con Muzzarella", precio: 270 },
-      // TODO: descripción pendiente (consultar restaurant).
-      { nombre: "Sándwich Don Quijote", precio: 370 },
+      {
+        nombre: "Sándwich Don Quijote",
+        descripcion: "Jamón y queso, pollo, aceituna, tomate, muzzarella.",
+        precio: 370,
+      },
     ],
   },
   PANCHOS: {
@@ -234,36 +242,36 @@ export const deliveryData = {
       {
         nombre: "Baurú Carne o Pollo",
         descripcion:
-          "Baurú de carne o pollo con jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Carne o pollo, jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 270,
       },
       {
         nombre: "Baurú Pancho",
         descripcion:
-          "Baurú de pancho con jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Pancho, jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
         nombre: "Baurú Don Quijote",
         descripcion:
-          "Baurú completo con carne, pollo, jamón, queso, huevo, calabresa, panceta, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Carne, pollo, jamón, queso, huevo, calabresa, panceta, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 350,
       },
       {
         nombre: "Baurú Calabresa",
         descripcion:
-          "Baurú de calabresa con jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Calabresa, jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
         nombre: "Baurú Corazón de Pollo",
         descripcion:
-          "Baurú de corazón de pollo con jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
+          "Corazón de pollo, jamón, queso, lechuga, tomate, choclo, arvejas y aderezos.",
         precio: 310,
       },
       {
         nombre: "Porción de Fritas",
-        descripcion: "Porción de papas fritas para acompañar el Baurú.",
+        descripcion: "Porción de papas fritas.",
         precio: 50,
       },
     ],
@@ -282,16 +290,9 @@ export const deliveryData = {
         items: [
           { nombre: "Boloñesa" },
           { nombre: "Cuatro Quesos" },
-          {
-            nombre: "Caruso",
-            descripcion: "Salsa cremosa con jamón y champiñones.",
-          },
-          // TODO: descripción pendiente (consultar restaurant).
+          { nombre: "Caruso" },
           { nombre: "Fileto" },
-          {
-            nombre: "Rosa",
-            descripcion: "Salsa de tomate y crema.",
-          },
+          { nombre: "Rosa" },
         ],
       },
     },
@@ -304,18 +305,17 @@ export const deliveryData = {
           { nombre: "Hamburguesa al Pan", precio: 360 },
           {
             nombre: "Hamburguesa Completa",
-            descripcion: "Hamburguesa con lechuga, tomate, jamón cocido, queso y huevo.",
+            descripcion: "Lechuga, tomate, jamón cocido, queso y huevo.",
             precio: 390,
           },
           {
-            nombre: "Hamburguesa Completa",
+            nombre: "Hamburguesa Completa con Papas",
             descripcion:
-              "Hamburguesa con lechuga, tomate, jamón cocido, queso y huevo. Acompañada de papas fritas.",
+              "Lechuga, tomate, jamón cocido, queso y huevo.",
             precio: 460,
           },
           {
             nombre: "Hamburguesa Kids",
-            descripcion: "Acompañada de papas fritas.",
             precio: 310,
           },
         ],
@@ -324,29 +324,30 @@ export const deliveryData = {
         items: [
           {
             nombre: "Milanesa Napolitana",
-            descripcion: "Acompañada de guarnición.",
             precio: 480,
           },
           {
-            nombre: "Milanesa Napolitana",
-            descripcion: "Para 2 personas. Acompañada de guarnición.",
+            nombre: "Milanesa Napolitana para Dos",
             precio: 910,
           },
           {
             nombre: "Milanesa",
-            descripcion: "A elección: carne o pollo. Acompañada de guarnición.",
+            descripcion: "Carne o pollo.",
             precio: 410,
           },
-          { nombre: "Milanesa al Pan", precio: 410 },
+          {
+            nombre: "Milanesa al Pan",
+            descripcion: "Lechuga, tomate y aderezos.",
+            precio: 410,
+          },
           {
             nombre: "Milanesa al Pan Completa",
-            descripcion: "Milanesa al pan con jamón, queso, lechuga y tomate.",
+            descripcion: "Jamón, queso, lechuga y tomate.",
             precio: 430,
           },
           {
-            nombre: "Milanesa al Pan Completa",
-            descripcion:
-              "Milanesa al pan con jamón, queso, lechuga y tomate. Acompañada de papas fritas.",
+            nombre: "Milanesa al Pan Completa con Fritas",
+            descripcion: "Jamón, queso, lechuga y tomate.",
             precio: 480,
           },
         ],
@@ -356,24 +357,23 @@ export const deliveryData = {
           {
             nombre: "Chivito al pan",
             descripcion:
-              "Chivito con carne, jamón, muzzarella, lechuga, tomate y mayonesa.",
+              "Carne, jamón, muzzarella, lechuga, tomate y mayonesa.",
             precio: 370,
           },
           {
             nombre: "Chivito Canadiense",
-            descripcion: "Chivito al pan con panceta.",
             precio: 510,
           },
           {
             nombre: "Chivito para Uno",
             descripcion:
-              "Chivito con carne o pollo, rusa, mixta, panceta, jamón, huevo, muzzarella y fritas.",
+              "Rusa, mixta y fritas, carne o pollo, panceta, jamón, huevo y muzzarella.",
             precio: 510,
           },
           {
             nombre: "Chivito para Dos",
             descripcion:
-              "Chivito con carne o pollo, rusa, mixta, panceta, jamón, huevo, muzzarella y fritas.",
+              "Rusa, mixta y fritas, carne o pollo, panceta, jamón, huevo y muzzarella.",
             precio: 1020,
           },
         ],
@@ -389,7 +389,7 @@ export const deliveryData = {
           {
             nombre: "Tortilla Don Quijote",
             descripcion:
-              "Lechuga, crutones de pan, queso parmesano y aderezo César.",
+              "Jamón, aceituna, muzzarella, morrón, cebolla y tomate.",
             precio: 450,
           },
         ],
@@ -398,7 +398,6 @@ export const deliveryData = {
         items: [
           {
             nombre: "Nuggets",
-            descripcion: "Acompañados de papas fritas.",
             precio: 370,
           },
           {
@@ -407,8 +406,7 @@ export const deliveryData = {
             precio: 450,
           },
           {
-            nombre: "Pollo",
-            descripcion: "Acompañado de guarnición.",
+            nombre: "Suprema a la plancha con guarnición",
             precio: 400,
           },
         ],
@@ -426,11 +424,13 @@ export const deliveryData = {
       },
       { nombre: "Fritas Cuatro Quesos", precio: 270 },
       { nombre: "Fritas Cheddar", precio: 270 },
-      // TODO: descripción pendiente (consultar restaurant).
-      { nombre: "Fritas Don Quijote", precio: 380 },
+      {
+        nombre: "Fritas Don Quijote",
+        descripcion: "Panceta, morrón, cebolla y carne salteada.",
+        precio: 380,
+      },
       {
         nombre: "Papas Noisette",
-        descripcion: "Bolitas de papa crocantes.",
         precio: 260,
       },
       { nombre: "Fritas con Cheddar y Panceta", precio: 310 },
@@ -442,12 +442,12 @@ export const deliveryData = {
       {
         nombre: "Don Quijote",
         descripcion:
-          "Combinado de lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevo, cebolla y pepino.",
+          "Lechuga, tomate, zanahoria, morrón, aceitunas, palmitos, huevo, cebolla y pepino.",
         precio: 380,
       },
       {
         nombre: "Ensalada César",
-        descripcion: "Lechuga, crutones de pan, queso parmesano y aderezo César.",
+        descripcion: "Lechuga, tomate cherry, pollo, pan croutons, salsa César.",
         precio: 430,
       },
       { nombre: "Remolacha y Zanahoria", precio: 250 },
@@ -468,12 +468,22 @@ export const deliveryData = {
         descripcion: "Ensalada de papa, zanahoria y arvejas con mayonesa.",
         precio: 200,
       },
+      {
+        nombre: "Ensalada de Camarones",
+        descripcion: "Lechuga, tomate cherry, rúcula, pepino, naranja y camarones.",
+        precio: 550,
+      },
+      {
+        nombre: "Vegetales Salteados",
+        descripcion: "Repollo morado, repollo blanco, calabacín, zanahoria, brócoli, cebolla y morrón.",
+        precio: 350,
+      },
     ],
   },
   BEBIDAS: {
     tipo: "simple",
     items: [
-      { nombre: "Cerveza Litro", precio: 280 },
+      { nombre: "Cerveza Patricia Litro", precio: 280 },
       { nombre: "Zillertal Litro", precio: 310 },
       { nombre: "Stella Artois Litro", precio: 310 },
       { nombre: "Coca Cola 2L", precio: 130 },
@@ -487,26 +497,33 @@ export const deliveryData = {
     items: [
       {
         nombre: "Torta 3X3",
-        descripcion: "Torta helada.",
         precio: 250,
       },
       { nombre: "Flan", precio: 180 },
       {
         nombre: "Flan con Dulce",
-        descripcion: "Flan con dulce de leche.",
         precio: 200,
       },
-      // TODO: confirmar si el nombre correcto es "Ramona" o "Romana".
       {
-        nombre: "Torta Ramona",
-        descripcion: "Torta helada.",
+        nombre: "Torta Romana",
         precio: 250,
       },
       {
         nombre: "Príncipe Humberto",
-        descripcion: "Postre de galletitas, dulce de leche, crema y merengue.",
         precio: 250,
       },
+    ],
+  },
+  HELADOS: {
+    tipo: "simple",
+    items: [
+      { nombre: "Crufi Max", precio: 120 },
+      { nombre: "Casata Triple", precio: 140 },
+      { nombre: "Casata Mixta", precio: 120 },
+      { nombre: "Sándwich Helado", precio: 140 },
+      { nombre: "Barrita Crufi", precio: 120 },
+      { nombre: "Copa Helada", precio: 130 },
+      { nombre: "Palito de Agua", precio: 40 },
     ],
   },
 };
