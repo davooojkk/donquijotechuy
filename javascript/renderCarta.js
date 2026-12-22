@@ -1,6 +1,4 @@
-const priceFormatter = new Intl.NumberFormat("es-UY", {
-  maximumFractionDigits: 0,
-});
+import { DEFAULT_LOCALE, LOCALES } from "../i18n/locales.js";
 
 function slugify(value) {
   return value
@@ -11,73 +9,6 @@ function slugify(value) {
     .replace(/(^-|-$)/g, "");
 }
 
-function categoryLabel(name, friendlyNames) {
-  return (
-    friendlyNames[name] ||
-    name.charAt(0).toUpperCase() + name.slice(1).toLocaleLowerCase("es-UY")
-  );
-}
-
-function formatPrice(value) {
-  if (value == null || value === "") return null;
-  return `$${typeof value === "number" ? priceFormatter.format(value) : value}`;
-}
-
-function appendPrice(container, label, value) {
-  const formattedPrice = formatPrice(value);
-  if (!formattedPrice) return;
-
-  const price = document.createElement("span");
-  if (label) {
-    const priceLabel = document.createElement("small");
-    priceLabel.textContent = label;
-    price.appendChild(priceLabel);
-  }
-  price.append(document.createTextNode(formattedPrice));
-  container.appendChild(price);
-}
-
-function createDishCard(item, showPortion) {
-  const card = document.createElement("article");
-  card.classList.add("dish-card");
-
-  const copy = document.createElement("div");
-  copy.classList.add("dish-card__copy");
-
-  const name = document.createElement("h4");
-  name.textContent = item.nombre;
-  copy.appendChild(name);
-
-  const descriptionText =
-    typeof item.descripcion === "string" ? item.descripcion.trim() : "";
-
-  if (descriptionText) {
-    const description = document.createElement("p");
-    description.classList.add("dish-card__description");
-    description.textContent = descriptionText;
-    copy.appendChild(description);
-  }
-
-  const prices = document.createElement("div");
-  prices.classList.add("dish-card__prices");
-
-  if (item.medioMetro != null) {
-    appendPrice(prices, "1/2 metro", item.medioMetro);
-    if (showPortion && item.porcion != null) appendPrice(prices, "Porción", item.porcion);
-  } else {
-    appendPrice(prices, "", item.precio);
-  }
-
-  card.appendChild(copy);
-  if (prices.childElementCount) {
-    card.appendChild(prices);
-  } else {
-    card.classList.add("dish-card--no-price");
-  }
-
-  return card;
-}
-
 function countItems(category) {
   if (category.tipo === "simple") return category.items?.length || 0;
   return Object.values(category.subcategorias || {}).reduce(
@@ -86,29 +17,128 @@ function countItems(category) {
   );
 }
 
-function createDishGrid(items, showPortion) {
-  const grid = document.createElement("div");
-  grid.classList.add("dish-grid");
-  items.forEach((item) => grid.appendChild(createDishCard(item, showPortion)));
-  return grid;
-}
-
 export function renderCarta(data, options = {}) {
   const menuContainer = document.getElementById("carta");
   const categoryContainer = document.getElementById("categorias");
-  if (!menuContainer || !categoryContainer) return;
+  if (!menuContainer || !categoryContainer) return null;
 
-  const friendlyNames = options.friendlyNames || {};
+  const state = {
+    locale: options.locale || DEFAULT_LOCALE,
+    translate: options.t || ((key) => key),
+    catalog: options.catalog || {},
+  };
   const showPortion = options.showPortion !== false;
   const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   const categories = Object.entries(data).filter(([, category]) =>
     ["simple", "subcategorias"].includes(category.tipo),
   );
 
+  let numberFormatter = createNumberFormatter();
+  const buttons = new Map();
+
+  function createNumberFormatter() {
+    const meta = LOCALES[state.locale] || LOCALES[DEFAULT_LOCALE];
+    return new Intl.NumberFormat(meta.intlLocale, { maximumFractionDigits: 0 });
+  }
+
+  function categoryLabel(name) {
+    return (
+      state.catalog.categories?.[name] ||
+      name.charAt(0).toUpperCase() + name.slice(1).toLocaleLowerCase(state.locale)
+    );
+  }
+
+  function subcategoryLabel(categoryKey, subcategoryName) {
+    return (
+      state.catalog.subcategories?.[`${categoryKey}.${subcategoryName}`] ||
+      subcategoryName
+    );
+  }
+
+  function itemName(item) {
+    return state.catalog.names?.[item.nombre] || item.nombre;
+  }
+
+  function itemDescription(item) {
+    const source =
+      typeof item.descripcion === "string" ? item.descripcion.trim() : "";
+    if (!source) return "";
+    return state.catalog.descriptions?.[source] || source;
+  }
+
+  function formatPrice(value) {
+    if (value == null || value === "") return null;
+    return `$${typeof value === "number" ? numberFormatter.format(value) : value}`;
+  }
+
+  function appendPrice(container, labelKey, value) {
+    const formattedPrice = formatPrice(value);
+    if (!formattedPrice) return;
+
+    const price = document.createElement("span");
+    if (labelKey) {
+      const priceLabel = document.createElement("small");
+      priceLabel.textContent = state.translate(labelKey);
+      price.appendChild(priceLabel);
+    }
+    price.append(document.createTextNode(formattedPrice));
+    container.appendChild(price);
+  }
+
+  function createDishCard(item) {
+    const card = document.createElement("article");
+    card.classList.add("dish-card");
+
+    const copy = document.createElement("div");
+    copy.classList.add("dish-card__copy");
+
+    const name = document.createElement("h4");
+    name.textContent = itemName(item);
+    copy.appendChild(name);
+
+    const descriptionText = itemDescription(item);
+    if (descriptionText) {
+      const description = document.createElement("p");
+      description.classList.add("dish-card__description");
+      description.textContent = descriptionText;
+      copy.appendChild(description);
+    }
+
+    const prices = document.createElement("div");
+    prices.classList.add("dish-card__prices");
+
+    if (item.medioMetro != null) {
+      appendPrice(prices, "menu.price.halfMeter", item.medioMetro);
+      if (showPortion && item.porcion != null) {
+        appendPrice(prices, "menu.price.portion", item.porcion);
+      }
+    } else {
+      appendPrice(prices, "", item.precio);
+    }
+
+    card.appendChild(copy);
+    if (prices.childElementCount) {
+      card.appendChild(prices);
+    } else {
+      card.classList.add("dish-card--no-price");
+    }
+
+    return card;
+  }
+
+  function createDishGrid(items) {
+    const grid = document.createElement("div");
+    grid.classList.add("dish-grid");
+    items.forEach((item) => grid.appendChild(createDishCard(item)));
+    return grid;
+  }
+
   if (!categories.length) {
-    menuContainer.innerHTML = '<p class="menu-empty">La carta no está disponible en este momento.</p>';
+    menuContainer.innerHTML = `<p class="menu-empty">${state.translate(
+      "menu.error.unavailable",
+    )}</p>`;
     menuContainer.setAttribute("aria-busy", "false");
-    return;
+    return null;
   }
 
   const categoryBySlug = new Map(
@@ -118,8 +148,6 @@ export function renderCarta(data, options = {}) {
   let selectedSlug = categoryBySlug.has(initialSlug)
     ? initialSlug
     : slugify(categories[0][0]);
-
-  const buttons = new Map();
 
   function centerActiveButton(button) {
     if (!button) return;
@@ -132,7 +160,7 @@ export function renderCarta(data, options = {}) {
     });
   }
 
-  function renderSelectedCategory() {
+  function renderSelectedCategory(animate = true) {
     const selected = categoryBySlug.get(selectedSlug);
     if (!selected) return;
 
@@ -143,31 +171,39 @@ export function renderCarta(data, options = {}) {
 
     const heading = document.createElement("h2");
     heading.id = `categoria-${selectedSlug}`;
-    heading.textContent = categoryLabel(name, friendlyNames);
+    heading.textContent = categoryLabel(name);
 
     const itemCount = countItems(category);
     const count = document.createElement("p");
-    count.textContent = `${itemCount} ${itemCount === 1 ? "opción" : "opciones"}`;
+    count.textContent = state.translate(
+      `menu.options.${itemCount === 1 ? "one" : "other"}`,
+      { count: itemCount },
+    );
 
     intro.append(heading, count);
     fragment.appendChild(intro);
 
     if (category.tipo === "simple") {
-      fragment.appendChild(createDishGrid(category.items || [], showPortion));
+      fragment.appendChild(createDishGrid(category.items || []));
     } else {
       const subcategoryList = document.createElement("div");
       subcategoryList.classList.add("subcategory-list");
 
-      Object.entries(category.subcategorias || {}).forEach(([subcategoryName, subcategory]) => {
-        const section = document.createElement("section");
-        section.classList.add("subcategory");
+      Object.entries(category.subcategorias || {}).forEach(
+        ([subcategoryName, subcategory]) => {
+          const section = document.createElement("section");
+          section.classList.add("subcategory");
 
-        const subheading = document.createElement("h3");
-        subheading.textContent = subcategoryName;
+          const subheading = document.createElement("h3");
+          subheading.textContent = subcategoryLabel(name, subcategoryName);
 
-        section.append(subheading, createDishGrid(subcategory.items || [], showPortion));
-        subcategoryList.appendChild(section);
-      });
+          section.append(
+            subheading,
+            createDishGrid(subcategory.items || []),
+          );
+          subcategoryList.appendChild(section);
+        },
+      );
 
       fragment.appendChild(subcategoryList);
     }
@@ -182,7 +218,11 @@ export function renderCarta(data, options = {}) {
 
     centerActiveButton(buttons.get(selectedSlug));
 
-    if (!reducedMotionQuery.matches && typeof menuContainer.animate === "function") {
+    if (
+      animate &&
+      !reducedMotionQuery.matches &&
+      typeof menuContainer.animate === "function"
+    ) {
       menuContainer.animate(
         [
           { opacity: 0.35, transform: "translateY(0.5rem)" },
@@ -193,12 +233,19 @@ export function renderCarta(data, options = {}) {
     }
   }
 
+  function updateButtonLabels() {
+    buttons.forEach((button, slug) => {
+      const selected = categoryBySlug.get(slug);
+      if (selected) button.textContent = categoryLabel(selected.name);
+    });
+  }
+
   categories.forEach(([name]) => {
     const slug = slugify(name);
     const button = document.createElement("button");
     button.type = "button";
     button.classList.add("category-button");
-    button.textContent = categoryLabel(name, friendlyNames);
+    button.textContent = categoryLabel(name);
     button.setAttribute("aria-controls", "carta");
     button.setAttribute("aria-pressed", String(slug === selectedSlug));
     button.addEventListener("click", () => {
@@ -211,13 +258,31 @@ export function renderCarta(data, options = {}) {
     categoryContainer.appendChild(button);
   });
 
-  window.addEventListener("hashchange", () => {
+  const handleHashChange = () => {
     const nextSlug = decodeURIComponent(window.location.hash.slice(1));
     if (categoryBySlug.has(nextSlug) && nextSlug !== selectedSlug) {
       selectedSlug = nextSlug;
       renderSelectedCategory();
     }
-  });
+  };
 
+  window.addEventListener("hashchange", handleHashChange);
   renderSelectedCategory();
+
+  return {
+    update(nextOptions = {}) {
+      if (nextOptions.locale) state.locale = nextOptions.locale;
+      if (nextOptions.t) state.translate = nextOptions.t;
+      if (nextOptions.catalog) state.catalog = nextOptions.catalog;
+      numberFormatter = createNumberFormatter();
+      updateButtonLabels();
+      renderSelectedCategory(false);
+    },
+    getSelectedSlug() {
+      return selectedSlug;
+    },
+    destroy() {
+      window.removeEventListener("hashchange", handleHashChange);
+    },
+  };
 }

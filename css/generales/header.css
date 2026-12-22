@@ -19,9 +19,9 @@
 
 .site-header__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  column-gap: 0.6rem;
+  column-gap: 0.5rem;
   row-gap: 0;
   min-height: 4.5rem;
   padding-block: 0.6rem;
@@ -65,13 +65,64 @@
   text-transform: uppercase;
 }
 
+.header-actions {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.2rem;
+  border: 1px solid var(--g8);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--g10) 78%, transparent);
+}
+
+.lang-switcher__button {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  padding: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--surface);
+  cursor: pointer;
+  opacity: 0.72;
+  transition:
+    background-color var(--motion-base) var(--ease-standard),
+    opacity var(--motion-base) var(--ease-standard);
+}
+
+.lang-switcher__button img {
+  width: 1.5rem;
+  height: auto;
+  border-radius: 0.12rem;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--g11) 25%, transparent);
+}
+
+.lang-switcher__button[aria-pressed="true"] {
+  background: var(--a5);
+  opacity: 1;
+}
+
+.lang-switcher__button[aria-pressed="true"] img {
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--a5) 30%, transparent);
+}
+
 .menu-toggle {
-  grid-column: 3;
   display: grid;
   width: 2.75rem;
   height: 2.75rem;
+  flex: 0 0 auto;
   place-content: center;
   gap: 0.28rem;
+  padding: 0;
   border: 1px solid var(--g8);
   border-radius: 50%;
   background: transparent;
@@ -154,11 +205,10 @@
 }
 
 .header-contact {
-  grid-column: 2;
-  grid-row: 1;
   display: inline-flex;
   width: 2.75rem;
   height: 2.75rem;
+  flex: 0 0 auto;
   align-items: center;
   justify-content: center;
   border: 1px solid var(--a5);
@@ -182,8 +232,31 @@
     transform: translateY(-1px);
   }
 
+  .lang-switcher__button:hover {
+    background: var(--g9);
+    opacity: 1;
+  }
+
+  .lang-switcher__button[aria-pressed="true"]:hover {
+    background: var(--a2);
+  }
+
   .header-contact:hover {
     background: var(--a5);
     color: var(--ink);
+  }
+}
+
+@media (max-width: 26rem) {
+  .site-header__inner {
+    column-gap: 0.4rem;
+  }
+
+  .header-actions {
+    gap: 0.3rem;
+  }
+
+  .brand__copy {
+    display: none;
   }
 }

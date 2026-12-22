@@ -1,0 +1,93 @@
+export const uiEn = {
+  skipLink: "Skip to content",
+  "nav.aria": "Main navigation",
+  "nav.home": "Home",
+  "nav.carta": "Menu",
+  "nav.delivery": "Delivery",
+  "nav.hours": "Hours",
+  "menuToggle.open": "Open menu",
+  "menuToggle.close": "Close menu",
+  "lang.group": "Language",
+  "hero.eyebrow": "Chuy, Rocha, Uruguay",
+  "hero.title": "Tradition served <em>hot.</em>",
+  "hero.lead":
+    "Grill, pizzeria and home-style cooking in a space made for sharing. Choose how you want to enjoy Don Quijote and find the full menu in just a few steps.",
+  "hero.openStatus":
+    "<span aria-hidden=\"true\"></span>Open today · Dine-in 09:00–00:00",
+  "hero.gallery.aria": "Our kitchen",
+  "hero.gallery.pizzeria": "Pizzeria",
+  "hero.gallery.parrilla": "Grill",
+  "hero.gallery.cafeteria": "Coffee Shop",
+  "hero.img.pizzeriaAlt": "Don Quijote rectangular pizza",
+  "hero.img.parrillaAlt": "Don Quijote grill platter",
+  "hero.img.cafeteriaAlt": "Don Quijote coffee, juices and sandwiches",
+  "hero.button.carta": "View menu",
+  "hero.button.delivery": "View delivery menu",
+  "menu.noscript": "You need to enable JavaScript to view the menu.",
+  "menu.categories.aria": "Menu categories",
+  "menu.options.one": "{count} option",
+  "menu.options.other": "{count} options",
+  "menu.price.halfMeter": "Half meter",
+  "menu.price.portion": "Portion",
+  "menu.error.unavailable": "The menu is not available right now.",
+  "menu.hero.carta.eyebrow": "At the restaurant",
+  "menu.hero.carta.title": "Dine-in menu",
+  "menu.hero.carta.text":
+    "Browse all our dishes by category and quickly find what you want to enjoy.",
+  "menu.hero.delivery.eyebrow": "Wherever you are",
+  "menu.hero.delivery.title": "Delivery menu",
+  "menu.hero.delivery.text":
+    "Choose your order by category, check the prices and message us on WhatsApp to arrange delivery.",
+  "menu.summary.carta.eyebrow": "Full menu",
+  "menu.summary.carta.title": "Take your time",
+  "menu.summary.carta.text":
+    "Every dish available for dine-in, with clear prices and categories always at hand. If you need help, just ask our staff.",
+  "menu.summary.delivery.eyebrow": "Delivery",
+  "menu.summary.delivery.title": "Your order, made simple",
+  "menu.summary.delivery.text":
+    "Find the dish, check the price and complete your order on WhatsApp.",
+  "menu.summary.order": "Order now",
+  "hours.eyebrow": "Every day",
+  "hours.title": "There is always a good time to come back.",
+  "hours.text": "Check our hours and find us easily in Chuy, Rocha.",
+  "hours.local": "Dine-in",
+  "hours.delivery": "Delivery",
+  "hours.directions": "Get directions",
+  "payment.label": "Payment methods",
+  "payment.title": "Pay however is most convenient for you.",
+  "payment.text":
+    "We accept cash in different currencies and domestic or foreign cards.",
+  "payment.cash": "Cash",
+  "payment.cashDetail": "Uruguayan pesos, reais and US dollars",
+  "payment.cards": "Cards",
+  "payment.cardsDetail": "Domestic and foreign",
+  "currency.label": "Foreign currencies",
+  "currency.title": "You can also pay in your own currency.",
+  "currency.text":
+    "At Don Quijote we accept the following foreign currencies.",
+  "currency.brl": "Brazilian real",
+  "currency.brlRate": "Exchange rate: 8",
+  "currency.usd": "US dollar",
+  "currency.usdRate": "Exchange rate: 40",
+  "footer.creditPrefix": "Design and development by",
+  "footer.aria": "Social media and contact",
+  "footer.instagram": "Instagram",
+  "footer.address": "Location",
+  "footer.whatsapp": "WhatsApp",
+  "whatsapp.orderMessage":
+    "Hi, I'm coming from the Don Quijote Delivery Menu and I'd like to place an order.",
+  "whatsapp.contactMessage":
+    "Hi, I'm coming from the Don Quijote Digital Menu and I'd like to get in touch.",
+  "meta.home.title": "Don Quijote Restaurant - Dine-In Menu in Chuy, Rocha",
+  "meta.home.description":
+    "Full dine-in menu for Don Quijote Restaurant in Chuy, Rocha: grill, pizzas, pastas, short orders and drinks. Hours and directions.",
+  "meta.home.ogDescription":
+    "Grill, pizzeria and home-style cooking. Check out the full dine-in menu, opening hours and how to get to Don Quijote in Chuy, Rocha.",
+  "meta.delivery.title": "Don Quijote Restaurant - Delivery in Chuy, Rocha",
+  "meta.delivery.description":
+    "Full delivery menu for Don Quijote Restaurant in Chuy, Rocha: pizzas, grill, short orders and drinks. Order by WhatsApp every day.",
+  "meta.delivery.ogDescription":
+    "Pizzas, grill, short orders and drinks with up-to-date prices. Place your order by WhatsApp every day in Chuy, Rocha.",
+  "meta.imageAlt":
+    "Don Quijote Restaurant pizza featuring the restaurant's name",
+};

@@ -1,0 +1,93 @@
+export const uiPt = {
+  skipLink: "Pular para o conteúdo",
+  "nav.aria": "Navegação principal",
+  "nav.home": "Início",
+  "nav.carta": "Cardápio",
+  "nav.delivery": "Delivery",
+  "nav.hours": "Horários",
+  "menuToggle.open": "Abrir menu",
+  "menuToggle.close": "Fechar menu",
+  "lang.group": "Idioma",
+  "hero.eyebrow": "Chuy, Rocha, Uruguai",
+  "hero.title": "Tradição servida <em>quente.</em>",
+  "hero.lead":
+    "Churrasco, pizzaria e cozinha caseira em um espaço feito para compartilhar. Escolha como aproveitar o Don Quijote e encontre todo o cardápio em poucos passos.",
+  "hero.openStatus":
+    "<span aria-hidden=\"true\"></span>Aberto hoje · Presencial 09:00–00:00",
+  "hero.gallery.aria": "Nossa cozinha",
+  "hero.gallery.pizzeria": "Pizzaria",
+  "hero.gallery.parrilla": "Churrasco",
+  "hero.gallery.cafeteria": "Cafeteria",
+  "hero.img.pizzeriaAlt": "Pizza retangular do Don Quijote",
+  "hero.img.parrillaAlt": "Prato de churrasco do Don Quijote",
+  "hero.img.cafeteriaAlt": "Café, sucos e sanduíches do Don Quijote",
+  "hero.button.carta": "Ver cardápio",
+  "hero.button.delivery": "Ver cardápio delivery",
+  "menu.noscript": "Você precisa ativar o JavaScript para visualizar o cardápio.",
+  "menu.categories.aria": "Categorias do cardápio",
+  "menu.options.one": "{count} opção",
+  "menu.options.other": "{count} opções",
+  "menu.price.halfMeter": "Meio metro",
+  "menu.price.portion": "Porção",
+  "menu.error.unavailable": "O cardápio não está disponível no momento.",
+  "menu.hero.carta.eyebrow": "No restaurante",
+  "menu.hero.carta.title": "Cardápio presencial",
+  "menu.hero.carta.text":
+    "Explore todos os nossos pratos por categoria e encontre rapidamente o que você quer saborear.",
+  "menu.hero.delivery.eyebrow": "Onde você estiver",
+  "menu.hero.delivery.title": "Cardápio delivery",
+  "menu.hero.delivery.text":
+    "Escolha seu pedido por categoria, confira os preços e fale com a gente pelo WhatsApp para combinar a entrega.",
+  "menu.summary.carta.eyebrow": "Cardápio completo",
+  "menu.summary.carta.title": "Escolha com calma",
+  "menu.summary.carta.text":
+    "Todos os pratos servidos no salão, com preços claros e categorias sempre à mão. Se precisar de ajuda, fale com nossa equipe.",
+  "menu.summary.delivery.eyebrow": "Delivery",
+  "menu.summary.delivery.title": "Seu pedido, mais simples",
+  "menu.summary.delivery.text":
+    "Encontre o prato, confira o preço e finalize o pedido pelo WhatsApp.",
+  "menu.summary.order": "Pedir agora",
+  "hours.eyebrow": "Todos os dias",
+  "hours.title": "Sempre há um bom momento para voltar.",
+  "hours.text": "Confira nossos horários e encontre a gente facilmente em Chuy, Rocha.",
+  "hours.local": "Presencial",
+  "hours.delivery": "Delivery",
+  "hours.directions": "Como chegar",
+  "payment.label": "Formas de pagamento",
+  "payment.title": "Pague da forma que for mais prática.",
+  "payment.text":
+    "Aceitamos dinheiro em diferentes moedas e cartões nacionais ou estrangeiros.",
+  "payment.cash": "Dinheiro",
+  "payment.cashDetail": "Pesos uruguaios, reais e dólares",
+  "payment.cards": "Cartões",
+  "payment.cardsDetail": "Uruguaios e estrangeiros",
+  "currency.label": "Moedas estrangeiras",
+  "currency.title": "Você também pode pagar na sua moeda.",
+  "currency.text":
+    "No Don Quijote aceitamos as seguintes moedas estrangeiras.",
+  "currency.brl": "Real brasileiro",
+  "currency.brlRate": "Cotação: 8",
+  "currency.usd": "Dólar americano",
+  "currency.usdRate": "Cotação: 40",
+  "footer.creditPrefix": "Design e desenvolvimento por",
+  "footer.aria": "Redes sociais e contato",
+  "footer.instagram": "Instagram",
+  "footer.address": "Endereço",
+  "footer.whatsapp": "WhatsApp",
+  "whatsapp.orderMessage":
+    "Olá, vim pelo Cardápio Delivery do Don Quijote e gostaria de fazer um pedido.",
+  "whatsapp.contactMessage":
+    "Olá, vim pelo Menu Digital do Don Quijote e gostaria de falar com vocês.",
+  "meta.home.title": "Don Quijote Restaurant - Cardápio presencial em Chuy, Rocha",
+  "meta.home.description":
+    "Cardápio presencial completo do Don Quijote Restaurant em Chuy, Rocha: churrasco, pizzas, massas, pratos rápidos e bebidas. Horários e como chegar.",
+  "meta.home.ogDescription":
+    "Churrasco, pizzaria e cozinha caseira. Confira o cardápio presencial completo, os horários e como chegar ao Don Quijote em Chuy, Rocha.",
+  "meta.delivery.title": "Don Quijote Restaurant - Delivery em Chuy, Rocha",
+  "meta.delivery.description":
+    "Cardápio delivery completo do Don Quijote Restaurant em Chuy, Rocha: pizzas, churrasco, pratos rápidos e bebidas. Peça pelo WhatsApp todos os dias.",
+  "meta.delivery.ogDescription":
+    "Pizzas, churrasco, pratos rápidos e bebidas com preços atualizados. Faça seu pedido pelo WhatsApp todos os dias em Chuy, Rocha.",
+  "meta.imageAlt":
+    "Pizza do Don Quijote Restaurant com o nome do restaurante",
+};

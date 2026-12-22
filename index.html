@@ -9,6 +9,7 @@
     <meta
       name="description"
       content="Carta presencial completa de Don Quijote Restaurant en Chuy, Rocha: parrilla, pizzas, pastas, minutas y bebidas. Horarios y cómo llegar."
+      data-i18n-attr="content:meta.home.description"
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://donquijotechuy.com/" />
@@ -21,17 +22,19 @@
     />
     <link rel="stylesheet" href="./css/style.min.css" />
     <link rel="icon" href="./img/icons/donquijote-logo.ico" type="image/x-icon" />
-    <title>Don Quijote Restaurant - Carta presencial en Chuy, Rocha</title>
+    <title data-i18n="meta.home.title">Don Quijote Restaurant - Carta presencial en Chuy, Rocha</title>
     <meta property="og:locale" content="es_UY" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Don Quijote Restaurant" />
     <meta
       property="og:title"
       content="Don Quijote Restaurant - Carta presencial en Chuy, Rocha"
+      data-i18n-attr="content:meta.home.title"
     />
     <meta
       property="og:description"
       content="Parrilla, pizzería y cocina casera. Consultá la carta presencial completa, los horarios y cómo llegar a Don Quijote en Chuy, Rocha."
+      data-i18n-attr="content:meta.home.ogDescription"
     />
     <meta property="og:url" content="https://donquijotechuy.com/" />
     <meta
@@ -43,15 +46,18 @@
     <meta
       property="og:image:alt"
       content="Pizza de Don Quijote Restaurant con el nombre del restaurante"
+      data-i18n-attr="content:meta.imageAlt"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
       content="Don Quijote Restaurant - Carta presencial en Chuy, Rocha"
+      data-i18n-attr="content:meta.home.title"
     />
     <meta
       name="twitter:description"
       content="Parrilla, pizzería y cocina casera. Consultá la carta presencial completa, los horarios y cómo llegar a Don Quijote en Chuy, Rocha."
+      data-i18n-attr="content:meta.home.ogDescription"
     />
     <meta
       name="twitter:image"
@@ -99,7 +105,7 @@
   </head>
 
   <body>
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <a class="skip-link" href="#contenido" data-i18n="skipLink">Saltar al contenido</a>
 
     <header class="site-header">
       <div class="site-header__inner page-shell">
@@ -117,43 +123,112 @@
           </span>
         </div>
 
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-navigation"
-          aria-label="Abrir menú"
-        >
-          <span></span><span></span><span></span>
-        </button>
+        <div class="header-actions">
+          <div
+            class="lang-switcher"
+            role="group"
+            aria-label="Idioma"
+            data-i18n-attr="aria-label:lang.group"
+          >
+            <button
+              type="button"
+              class="lang-switcher__button"
+              data-locale="es"
+              aria-pressed="true"
+              aria-label="Español"
+              title="Español"
+              lang="es"
+            >
+              <img
+                src="./img/icons/Uruguay.svg"
+                width="24"
+                height="18"
+                alt=""
+              />
+            </button>
+            <button
+              type="button"
+              class="lang-switcher__button"
+              data-locale="en"
+              aria-pressed="false"
+              aria-label="English"
+              title="English"
+              lang="en"
+            >
+              <img
+                src="./img/icons/Unitedstates.svg"
+                width="24"
+                height="18"
+                alt=""
+              />
+            </button>
+            <button
+              type="button"
+              class="lang-switcher__button"
+              data-locale="pt"
+              aria-pressed="false"
+              aria-label="Português"
+              title="Português"
+              lang="pt-BR"
+            >
+              <img
+                src="./img/icons/Brasil.svg"
+                width="24"
+                height="18"
+                alt=""
+              />
+            </button>
+          </div>
 
-        <nav class="site-nav" id="site-navigation" aria-label="Navegación principal">
-          <a href="#inicio">Inicio</a>
-          <a href="#contenido" aria-current="page">Carta</a>
-          <a href="#horarios">Horarios</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-navigation"
+            aria-label="Abrir menú"
+            data-i18n-attr="aria-label:menuToggle.open"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+        <nav
+          class="site-nav"
+          id="site-navigation"
+          aria-label="Navegación principal"
+          data-i18n-attr="aria-label:nav.aria"
+        >
+          <a href="#inicio" data-i18n="nav.home">Inicio</a>
+          <a href="#contenido" aria-current="page" data-i18n="nav.carta">Carta</a>
+          <a href="#horarios" data-i18n="nav.hours">Horarios</a>
         </nav>
       </div>
     </header>
 
     <section class="hero page-shell" id="inicio">
       <div class="hero__copy">
-        <p class="eyebrow">Chuy, Rocha, Uruguay</p>
-        <h1>Tradición que se sirve <em>caliente.</em></h1>
-        <p class="hero__lead">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Chuy, Rocha, Uruguay</p>
+        <h1 data-i18n-html="hero.title">Tradición que se sirve <em>caliente.</em></h1>
+        <p class="hero__lead" data-i18n="hero.lead">
           Parrilla, pizzería y cocina casera en un espacio pensado para compartir.
           Elegí cómo disfrutar Don Quijote y encontrá toda la carta en pocos pasos.
         </p>
         <div class="hero__actions">
           <a class="button button--primary" href="#contenido">
-            Ver carta <span aria-hidden="true">↗</span>
+            <span data-i18n="hero.button.carta">Ver carta</span>
+            <span aria-hidden="true">↗</span>
           </a>
         </div>
-        <p class="open-status">
+        <p class="open-status" data-i18n-html="hero.openStatus">
           <span aria-hidden="true"></span>Abierto hoy · Local 09:00–00:00 h
         </p>
       </div>
 
-      <div class="hero-gallery" aria-label="Nuestra cocina">
+      <div
+        class="hero-gallery"
+        aria-label="Nuestra cocina"
+        data-i18n-attr="aria-label:hero.gallery.aria"
+      >
         <figure class="hero-gallery__main">
           <img
             src="./img/src/hero/hero-pizzeria-hd.jpg"
@@ -161,8 +236,9 @@
             height="1551"
             fetchpriority="high"
             alt="Pizza rectangular de Don Quijote"
+            data-i18n-attr="alt:hero.img.pizzeriaAlt"
           />
-          <figcaption>Pizzería</figcaption>
+          <figcaption data-i18n="hero.gallery.pizzeria">Pizzería</figcaption>
         </figure>
         <figure>
           <img
@@ -171,8 +247,9 @@
             height="1536"
             decoding="async"
             alt="Plato de parrilla de Don Quijote"
+            data-i18n-attr="alt:hero.img.parrillaAlt"
           />
-          <figcaption>Parrilla</figcaption>
+          <figcaption data-i18n="hero.gallery.parrilla">Parrilla</figcaption>
         </figure>
         <figure>
           <img
@@ -181,8 +258,9 @@
             height="1536"
             decoding="async"
             alt="Café, jugos y sándwiches de Don Quijote"
+            data-i18n-attr="alt:hero.img.cafeteriaAlt"
           />
-          <figcaption>Cafetería</figcaption>
+          <figcaption data-i18n="hero.gallery.cafeteria">Cafetería</figcaption>
         </figure>
       </div>
     </section>
@@ -190,24 +268,28 @@
     <main id="contenido">
       <section class="menu-hero">
         <div class="menu-hero__inner page-shell">
-          <p class="eyebrow">En el restaurante</p>
-          <h2>Carta presencial</h2>
-          <p>
+          <p class="eyebrow" data-i18n="menu.hero.carta.eyebrow">En el restaurante</p>
+          <h2 data-i18n="menu.hero.carta.title">Carta presencial</h2>
+          <p data-i18n="menu.hero.carta.text">
             Explorá todos nuestros platos por categorías y encontrá rápidamente lo
             que querés disfrutar.
           </p>
         </div>
       </section>
 
-      <section class="category-bar" aria-label="Categorías de la carta">
+      <section
+        class="category-bar"
+        aria-label="Categorías de la carta"
+        data-i18n-attr="aria-label:menu.categories.aria"
+      >
         <div class="category-bar__inner page-shell" id="categorias"></div>
       </section>
 
       <div class="menu-layout page-shell">
         <aside class="menu-summary menu-summary--static">
-          <p class="eyebrow">Carta completa</p>
-          <h2>Elegí con calma</h2>
-          <p>
+          <p class="eyebrow" data-i18n="menu.summary.carta.eyebrow">Carta completa</p>
+          <h2 data-i18n="menu.summary.carta.title">Elegí con calma</h2>
+          <p data-i18n="menu.summary.carta.text">
             Todos los platos del local, con precios claros y categorías siempre a
             mano. Si necesitás ayuda, consultá a nuestro personal.
           </p>
@@ -215,7 +297,7 @@
 
         <section class="carta" id="carta" aria-live="polite" aria-busy="true">
           <noscript>
-            <p class="menu-error">
+            <p class="menu-error" data-i18n="menu.noscript">
               Necesitás activar JavaScript para visualizar la carta.
             </p>
           </noscript>
@@ -225,26 +307,29 @@
 
     <section class="hours-section page-shell" id="horarios">
       <div class="hours-section__copy">
-        <p class="eyebrow">Todos los días</p>
-        <h2>Siempre hay un buen momento para volver.</h2>
-        <p>Consultá nuestros horarios y encontranos fácilmente en Chuy, Rocha.</p>
+        <p class="eyebrow" data-i18n="hours.eyebrow">Todos los días</p>
+        <h2 data-i18n="hours.title">Siempre hay un buen momento para volver.</h2>
+        <p data-i18n="hours.text">
+          Consultá nuestros horarios y encontranos fácilmente en Chuy, Rocha.
+        </p>
       </div>
       <div class="hours-list">
         <div class="hours-row">
           <img src="./img/icons/cubiertos.svg" width="24" height="24" alt="" />
-          <strong>Local</strong>
+          <strong data-i18n="hours.local">Local</strong>
           <span>09:00–00:00 h</span>
         </div>
         <div class="hours-row">
           <img src="./img/icons/moto.svg" width="24" height="24" alt="" />
-          <strong>Delivery</strong>
+          <strong data-i18n="hours.delivery">Delivery</strong>
           <span>19:00–00:00 h</span>
         </div>
         <a
           class="button button--primary"
           href="https://maps.app.goo.gl/8VuwacE47hJgdb7s6"
         >
-          Cómo llegar <span aria-hidden="true">↗</span>
+          <span data-i18n="hours.directions">Cómo llegar</span>
+          <span aria-hidden="true">↗</span>
         </a>
       </div>
     </section>
@@ -252,9 +337,9 @@
     <section class="payment-section" aria-labelledby="payment-heading">
       <div class="payment-section__inner page-shell">
         <article class="payment-card payment-card--methods">
-          <p class="payment-card__label">Medios de pago</p>
-          <h2 id="payment-heading">Pagá como te quede más cómodo.</h2>
-          <p class="payment-card__description">
+          <p class="payment-card__label" data-i18n="payment.label">Medios de pago</p>
+          <h2 id="payment-heading" data-i18n="payment.title">Pagá como te quede más cómodo.</h2>
+          <p class="payment-card__description" data-i18n="payment.text">
             Aceptamos efectivo en distintas monedas y tarjetas nacionales o
             extranjeras.
           </p>
@@ -264,8 +349,8 @@
                 <img src="./img/icons/cash.svg" width="24" height="24" alt="" />
               </span>
               <span class="payment-method__copy">
-                <strong>Efectivo</strong>
-                <small>Pesos uruguayos, reales y dólares</small>
+                <strong data-i18n="payment.cash">Efectivo</strong>
+                <small data-i18n="payment.cashDetail">Pesos uruguayos, reales y dólares</small>
               </span>
             </li>
             <li>
@@ -278,17 +363,17 @@
                 />
               </span>
               <span class="payment-method__copy">
-                <strong>Tarjetas</strong>
-                <small>Uruguayas y extranjeras</small>
+                <strong data-i18n="payment.cards">Tarjetas</strong>
+                <small data-i18n="payment.cardsDetail">Uruguayas y extranjeras</small>
               </span>
             </li>
           </ul>
         </article>
 
         <article class="payment-card payment-card--currencies">
-          <p class="payment-card__label">Monedas extranjeras</p>
-          <h3>También podés pagar en tu moneda.</h3>
-          <p class="payment-card__description">
+          <p class="payment-card__label" data-i18n="currency.label">Monedas extranjeras</p>
+          <h3 data-i18n="currency.title">También podés pagar en tu moneda.</h3>
+          <p class="payment-card__description" data-i18n="currency.text">
             En Don Quijote aceptamos las siguientes monedas extranjeras.
           </p>
           <ul class="currency-list">
@@ -331,8 +416,8 @@
                 ></path>
               </svg>
               <span class="currency-item__copy">
-                <strong>Real brasileño</strong>
-                <small>Cotizamos a 8</small>
+                <strong data-i18n="currency.brl">Real brasileño</strong>
+                <small data-i18n="currency.brlRate">Cotizamos a 8</small>
               </span>
             </li>
             <li class="currency-item">
@@ -460,8 +545,8 @@
                 ></path>
               </svg>
               <span class="currency-item__copy">
-                <strong>Dólar estadounidense</strong>
-                <small>Cotizamos a 40</small>
+                <strong data-i18n="currency.usd">Dólar estadounidense</strong>
+                <small data-i18n="currency.usdRate">Cotizamos a 40</small>
               </span>
             </li>
           </ul>
@@ -474,21 +559,30 @@
         <div>
           <p class="site-footer__brand">Don Quijote Restaurant</p>
           <p class="site-footer__credit">
-            Diseño y desarrollo por
+            <span data-i18n="footer.creditPrefix">Diseño y desarrollo por</span>
             <a href="https://www.instagram.com/davotech.uy/">@davotech.uy</a>
           </p>
         </div>
-        <nav class="site-footer__links" aria-label="Redes sociales y contacto">
+        <nav
+          class="site-footer__links"
+          aria-label="Redes sociales y contacto"
+          data-i18n-attr="aria-label:footer.aria"
+        >
           <a
             href="https://www.instagram.com/parrilladadonquijote?igsh=cjRuMTdtNW94enk0"
+            data-i18n="footer.instagram"
             >Instagram</a
           >
-          <a href="https://maps.app.goo.gl/8VuwacE47hJgdb7s6">Dirección</a>
+          <a
+            href="https://maps.app.goo.gl/8VuwacE47hJgdb7s6"
+            data-i18n="footer.address"
+            >Dirección</a
+          >
         </nav>
       </div>
     </footer>
 
-    <script src="./javascript/site.js" defer></script>
+    <script type="module" src="./javascript/site.js"></script>
     <script type="module" src="./javascript/script1.js"></script>
   </body>
 </html>

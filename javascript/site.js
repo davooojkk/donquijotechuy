@@ -1,14 +1,30 @@
+import { initI18n, onLocaleChange, t } from "./i18n.js";
+
+initI18n();
+
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNavigation = document.getElementById("site-navigation");
 const siteHeader = document.querySelector(".site-header");
 const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function syncMenuToggleLabel() {
+  if (!menuToggle) return;
+  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+  menuToggle.setAttribute(
+    "aria-label",
+    t(isOpen ? "menuToggle.close" : "menuToggle.open"),
+  );
+}
 
 if (menuToggle && siteNavigation) {
   const desktopQuery = window.matchMedia("(min-width: 64rem)");
 
   const setMenuOpen = (isOpen) => {
     menuToggle.setAttribute("aria-expanded", String(isOpen));
-    menuToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+    menuToggle.setAttribute(
+      "aria-label",
+      t(isOpen ? "menuToggle.close" : "menuToggle.open"),
+    );
     siteNavigation.classList.toggle("is-open", isOpen);
     document.body.classList.toggle("menu-open", isOpen && !desktopQuery.matches);
   };
@@ -39,6 +55,11 @@ if (menuToggle && siteNavigation) {
   });
 
   desktopQuery.addEventListener("change", () => setMenuOpen(false));
+}
+
+if (menuToggle) {
+  syncMenuToggleLabel();
+  onLocaleChange(syncMenuToggleLabel);
 }
 
 if (siteHeader) {

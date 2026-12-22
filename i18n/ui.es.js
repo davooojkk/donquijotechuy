@@ -1,0 +1,93 @@
+export const uiEs = {
+  skipLink: "Saltar al contenido",
+  "nav.aria": "Navegación principal",
+  "nav.home": "Inicio",
+  "nav.carta": "Carta",
+  "nav.delivery": "Delivery",
+  "nav.hours": "Horarios",
+  "menuToggle.open": "Abrir menú",
+  "menuToggle.close": "Cerrar menú",
+  "lang.group": "Idioma",
+  "hero.eyebrow": "Chuy, Rocha, Uruguay",
+  "hero.title": "Tradición que se sirve <em>caliente.</em>",
+  "hero.lead":
+    "Parrilla, pizzería y cocina casera en un espacio pensado para compartir. Elegí cómo disfrutar Don Quijote y encontrá toda la carta en pocos pasos.",
+  "hero.openStatus":
+    "<span aria-hidden=\"true\"></span>Abierto hoy · Local 09:00–00:00 h",
+  "hero.gallery.aria": "Nuestra cocina",
+  "hero.gallery.pizzeria": "Pizzería",
+  "hero.gallery.parrilla": "Parrilla",
+  "hero.gallery.cafeteria": "Cafetería",
+  "hero.img.pizzeriaAlt": "Pizza rectangular de Don Quijote",
+  "hero.img.parrillaAlt": "Plato de parrilla de Don Quijote",
+  "hero.img.cafeteriaAlt": "Café, jugos y sándwiches de Don Quijote",
+  "hero.button.carta": "Ver carta",
+  "hero.button.delivery": "Ver carta delivery",
+  "menu.noscript": "Necesitás activar JavaScript para visualizar la carta.",
+  "menu.categories.aria": "Categorías de la carta",
+  "menu.options.one": "{count} opción",
+  "menu.options.other": "{count} opciones",
+  "menu.price.halfMeter": "1/2 metro",
+  "menu.price.portion": "Porción",
+  "menu.error.unavailable": "La carta no está disponible en este momento.",
+  "menu.hero.carta.eyebrow": "En el restaurante",
+  "menu.hero.carta.title": "Carta presencial",
+  "menu.hero.carta.text":
+    "Explorá todos nuestros platos por categorías y encontrá rápidamente lo que querés disfrutar.",
+  "menu.hero.delivery.eyebrow": "Donde estés",
+  "menu.hero.delivery.title": "Carta delivery",
+  "menu.hero.delivery.text":
+    "Elegí tu pedido por categorías, revisá los precios y escribinos por WhatsApp para coordinar la entrega.",
+  "menu.summary.carta.eyebrow": "Carta completa",
+  "menu.summary.carta.title": "Elegí con calma",
+  "menu.summary.carta.text":
+    "Todos los platos del local, con precios claros y categorías siempre a mano. Si necesitás ayuda, consultá a nuestro personal.",
+  "menu.summary.delivery.eyebrow": "Delivery",
+  "menu.summary.delivery.title": "Tu pedido, más simple",
+  "menu.summary.delivery.text":
+    "Encontrá el plato, revisá el precio y completá el pedido por WhatsApp.",
+  "menu.summary.order": "Pedir ahora",
+  "hours.eyebrow": "Todos los días",
+  "hours.title": "Siempre hay un buen momento para volver.",
+  "hours.text":
+    "Consultá nuestros horarios y encontranos fácilmente en Chuy, Rocha.",
+  "hours.local": "Local",
+  "hours.delivery": "Delivery",
+  "hours.directions": "Cómo llegar",
+  "payment.label": "Medios de pago",
+  "payment.title": "Pagá como te quede más cómodo.",
+  "payment.text":
+    "Aceptamos efectivo en distintas monedas y tarjetas nacionales o extranjeras.",
+  "payment.cash": "Efectivo",
+  "payment.cashDetail": "Pesos uruguayos, reales y dólares",
+  "payment.cards": "Tarjetas",
+  "payment.cardsDetail": "Uruguayas y extranjeras",
+  "currency.label": "Monedas extranjeras",
+  "currency.title": "También podés pagar en tu moneda.",
+  "currency.text":
+    "En Don Quijote aceptamos las siguientes monedas extranjeras.",
+  "currency.brl": "Real brasileño",
+  "currency.brlRate": "Cotizamos a 8",
+  "currency.usd": "Dólar estadounidense",
+  "currency.usdRate": "Cotizamos a 40",
+  "footer.creditPrefix": "Diseño y desarrollo por",
+  "footer.aria": "Redes sociales y contacto",
+  "footer.instagram": "Instagram",
+  "footer.address": "Dirección",
+  "footer.whatsapp": "WhatsApp",
+  "whatsapp.orderMessage":
+    "Hola, vengo desde la Carta Delivery de Don Quijote y me gustaría hacer un pedido",
+  "whatsapp.contactMessage":
+    "Hola, vengo desde el Menú Digital de Don Quijote, me gustaría hablar con ustedes",
+  "meta.home.title": "Don Quijote Restaurant - Carta presencial en Chuy, Rocha",
+  "meta.home.description":
+    "Carta presencial completa de Don Quijote Restaurant en Chuy, Rocha: parrilla, pizzas, pastas, minutas y bebidas. Horarios y cómo llegar.",
+  "meta.home.ogDescription":
+    "Parrilla, pizzería y cocina casera. Consultá la carta presencial completa, los horarios y cómo llegar a Don Quijote en Chuy, Rocha.",
+  "meta.delivery.title": "Don Quijote Restaurant - Delivery en Chuy, Rocha",
+  "meta.delivery.description":
+    "Carta delivery completa de Don Quijote Restaurant en Chuy, Rocha: pizzas, parrilla, minutas y bebidas. Pedí por WhatsApp todos los días.",
+  "meta.delivery.ogDescription":
+    "Pizzas, parrilla, minutas y bebidas con precios actualizados. Hacé tu pedido por WhatsApp todos los días en Chuy, Rocha.",
+  "meta.imageAlt": "Pizza de Don Quijote Restaurant con el nombre del restaurante",
+};

@@ -1,14 +1,17 @@
 import { deliveryData } from "./deliveryData.js";
 import { renderCarta } from "./renderCarta.js";
+import { getLocale, getMenuCatalog, onLocaleChange, t } from "./i18n.js";
 
 export function renderDelivery() {
-  renderCarta(deliveryData, {
+  const buildOptions = () => ({
+    locale: getLocale(),
+    t,
+    catalog: getMenuCatalog(),
     showPortion: true,
-    friendlyNames: {
-      MARISCOS: "Mariscos y Pescados",
-      SANDWICH: "Sándwiches",
-      BAURU: "Baurú",
-      HELADOS: "Helados Crufi",
-    },
   });
+
+  const controller = renderCarta(deliveryData, buildOptions());
+  if (controller) {
+    onLocaleChange(() => controller.update(buildOptions()));
+  }
 }
