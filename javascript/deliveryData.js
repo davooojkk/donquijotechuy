@@ -108,11 +108,11 @@ export const deliveryData = {
       Individual: {
         items: [
           {
-            nombre: "Asado",
+            nombre: "Asado con Guarnición",
             precio: 600,
           },
           {
-            nombre: "Entrecot",
+            nombre: "Entrecot con Guarnición",
             precio: 700,
           },
           {

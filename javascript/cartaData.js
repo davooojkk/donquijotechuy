@@ -101,8 +101,8 @@ export const cartaData = {
       },
       Carnes: {
         items: [
-          { nombre: "Asado de Tira", precio: 730 },
-          { nombre: "Entrecot Mariposa", precio: 830 },
+          { nombre: "Asado de Tira con Guarnición", precio: 730 },
+          { nombre: "Entrecot Mariposa con Guarnición", precio: 830 },
           { nombre: "Vacío", precio: 790 },
           { nombre: "Pollo a las Brasas", descripcion: "Porción de pollo asado a las brasas.", precio: 440 },
           {
