@@ -267,8 +267,6 @@ export const menuPt = {
     "Baurú Calabresa": "Bauru de Calabresa",
     "Baurú Corazón de Pollo": "Bauru de Coração de Frango",
     "Porción de Fritas": "Porção de Batata Frita",
-    "Sorrentinos": "Sorrentinos",
-    "Raviolones": "Raviolone",
     "Fileto": "Fileto",
     "Rosa": "Molho Rosa",
     "Hamburguesa al Pan": "Hambúrguer no Pão",

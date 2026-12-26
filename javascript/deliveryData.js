@@ -281,8 +281,8 @@ export const deliveryData = {
     subcategorias: {
       Pastas: {
         items: [
-          { nombre: "Sorrentinos", precio: 520 },
-          { nombre: "Raviolones", precio: 500 },
+          { nombre: "Sorrentinos de Jamón y Queso", precio: 520 },
+          { nombre: "Raviolones de Verduras", precio: 500 },
           { nombre: "Espagueti", precio: 300 },
         ],
       },

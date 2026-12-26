@@ -267,8 +267,6 @@ export const menuEn = {
     "Baurú Calabresa": "Calabresa Bauru",
     "Baurú Corazón de Pollo": "Chicken Heart Bauru",
     "Porción de Fritas": "Side of Fries",
-    "Sorrentinos": "Sorrentinos",
-    "Raviolones": "Ravioloni",
     "Fileto": "Fileto",
     "Rosa": "Pink Sauce",
     "Hamburguesa al Pan": "Burger on a Bun",
